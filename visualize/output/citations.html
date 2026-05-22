@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 700px;
+                 background-color: #1a1a2e;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body><h2 style='text-align:center;font-family:Arial;color:#333;margin:20px'>Citation Network</h2>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#e63946", "font": {"color": "white"}, "id": "The Deep Arbitrary Polynomial Chaos Neur", "label": "The Deep Arbitrary Polynomial Chaos Neur", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Development of a sensory-neural network ", "label": "Development of a sensory-neural network ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Parametrical Neural Network", "label": "Parametrical Neural Network", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Graph Embedded Intuitionistic Fuzzy Rand", "label": "Graph Embedded Intuitionistic Fuzzy Rand", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Acute Lymphoblastic Leukemia Detection U", "label": "Acute Lymphoblastic Leukemia Detection U", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Effect of dilution in asymmetric recurre", "label": "Effect of dilution in asymmetric recurre", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Hierarchical Attentional Hybrid Neural N", "label": "Hierarchical Attentional Hybrid Neural N", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Optimal hierarchical modular topologies ", "label": "Optimal hierarchical modular topologies ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Transfer Learning Using Ensemble Neural ", "label": "Transfer Learning Using Ensemble Neural ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "A Neural Network-Evolutionary Computatio", "label": "A Neural Network-Evolutionary Computatio", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Spiking Inception Module for Multi-layer", "label": "Spiking Inception Module for Multi-layer", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Improving Generalization of Deep Neural ", "label": "Improving Generalization of Deep Neural ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Analyzing the Performance of Graph Neura", "label": "Analyzing the Performance of Graph Neura", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Missing Data Imputation with Adversarial", "label": "Missing Data Imputation with Adversarial", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Transformers are Graph Neural Networks", "label": "Transformers are Graph Neural Networks", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Synthesis of recurrent neural networks f", "label": "Synthesis of recurrent neural networks f", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "On Information Plane Analyses of Neural ", "label": "On Information Plane Analyses of Neural ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Towards Dropout Training for Convolution", "label": "Towards Dropout Training for Convolution", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Fast and Deep Graph Neural Networks", "label": "Fast and Deep Graph Neural Networks", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Transition Propagation Graph Neural Netw", "label": "Transition Propagation Graph Neural Netw", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "MECCH: Metapath Context Convolution-base", "label": "MECCH: Metapath Context Convolution-base", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Multiclass Graph-Based Large Margin Clas", "label": "Multiclass Graph-Based Large Margin Clas", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Graph Convolutional Neural Networks with", "label": "Graph Convolutional Neural Networks with", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Modern graph neural networks do worse th", "label": "Modern graph neural networks do worse th", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "A Review on Neural Network Models of Sch", "label": "A Review on Neural Network Models of Sch", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Dual Accuracy-Quality-Driven Neural Netw", "label": "Dual Accuracy-Quality-Driven Neural Netw", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Directional Graph Networks", "label": "Directional Graph Networks", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "k-hop Graph Neural Networks", "label": "k-hop Graph Neural Networks", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "A Recurrent Probabilistic Neural Network", "label": "A Recurrent Probabilistic Neural Network", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Percolation Approach to Study Connectivi", "label": "Percolation Approach to Study Connectivi", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Adaptive Propagation Graph Convolutional", "label": "Adaptive Propagation Graph Convolutional", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "NeuroCoreX: An Open-Source FPGA-Based Sp", "label": "NeuroCoreX: An Open-Source FPGA-Based Sp", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Study of a committee of neural networks ", "label": "Study of a committee of neural networks ", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Social Influence Prediction with Train a", "label": "Social Influence Prediction with Train a", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "A Learning Framework for n-bit Quantized", "label": "A Learning Framework for n-bit Quantized", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Newton-Puiseux Analysis for Interpretabi", "label": "Newton-Puiseux Analysis for Interpretabi", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "mFI-PSO: A Flexible and Effective Method", "label": "mFI-PSO: A Flexible and Effective Method", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Tackling the Curse of Dimensionality wit", "label": "Tackling the Curse of Dimensionality wit", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Further advantages of data augmentation ", "label": "Further advantages of data augmentation ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Learning Active Subspaces and Discoverin", "label": "Learning Active Subspaces and Discoverin", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Existence and Global Logarithmic Stabili", "label": "Existence and Global Logarithmic Stabili", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Deep Graph Neural Networks with Shallow ", "label": "Deep Graph Neural Networks with Shallow ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Phase Transitions of Neural Networks", "label": "Phase Transitions of Neural Networks", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Using Neural Networks for Relation Extra", "label": "Using Neural Networks for Relation Extra", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Understanding Neural Networks and Indivi", "label": "Understanding Neural Networks and Indivi", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "CiwGAN and fiwGAN: Encoding information ", "label": "CiwGAN and fiwGAN: Encoding information ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Continual Learning for Recurrent Neural ", "label": "Continual Learning for Recurrent Neural ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Graph Neural Networks for Graph Drawing", "label": "Graph Neural Networks for Graph Drawing", "shape": "dot", "size": 15}]);
+                  edges = new vis.DataSet([{"arrows": "to", "from": "The Deep Arbitrary Polynomial Chaos Neur", "to": "Development of a sensory-neural network "}, {"arrows": "to", "from": "Parametrical Neural Network", "to": "Development of a sensory-neural network "}, {"arrows": "to", "from": "Graph Embedded Intuitionistic Fuzzy Rand", "to": "Acute Lymphoblastic Leukemia Detection U"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "Acute Lymphoblastic Leukemia Detection U"}, {"arrows": "to", "from": "Hierarchical Attentional Hybrid Neural N", "to": "Optimal hierarchical modular topologies "}, {"arrows": "to", "from": "Transfer Learning Using Ensemble Neural ", "to": "Optimal hierarchical modular topologies "}, {"arrows": "to", "from": "A Neural Network-Evolutionary Computatio", "to": "Spiking Inception Module for Multi-layer"}, {"arrows": "to", "from": "The Deep Arbitrary Polynomial Chaos Neur", "to": "Spiking Inception Module for Multi-layer"}, {"arrows": "to", "from": "Development of a sensory-neural network ", "to": "Spiking Inception Module for Multi-layer"}, {"arrows": "to", "from": "Hierarchical Attentional Hybrid Neural N", "to": "Improving Generalization of Deep Neural "}, {"arrows": "to", "from": "Analyzing the Performance of Graph Neura", "to": "Improving Generalization of Deep Neural "}, {"arrows": "to", "from": "Missing Data Imputation with Adversarial", "to": "Improving Generalization of Deep Neural "}, {"arrows": "to", "from": "Graph Embedded Intuitionistic Fuzzy Rand", "to": "Transformers are Graph Neural Networks"}, {"arrows": "to", "from": "Synthesis of recurrent neural networks f", "to": "Transformers are Graph Neural Networks"}, {"arrows": "to", "from": "On Information Plane Analyses of Neural ", "to": "Transformers are Graph Neural Networks"}, {"arrows": "to", "from": "Towards Dropout Training for Convolution", "to": "Fast and Deep Graph Neural Networks"}, {"arrows": "to", "from": "Transition Propagation Graph Neural Netw", "to": "Fast and Deep Graph Neural Networks"}, {"arrows": "to", "from": "MECCH: Metapath Context Convolution-base", "to": "Multiclass Graph-Based Large Margin Clas"}, {"arrows": "to", "from": "Graph Convolutional Neural Networks with", "to": "Multiclass Graph-Based Large Margin Clas"}, {"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Multiclass Graph-Based Large Margin Clas"}, {"arrows": "to", "from": "Analyzing the Performance of Graph Neura", "to": "Modern graph neural networks do worse th"}, {"arrows": "to", "from": "Improving Generalization of Deep Neural ", "to": "Modern graph neural networks do worse th"}, {"arrows": "to", "from": "A Review on Neural Network Models of Sch", "to": "Dual Accuracy-Quality-Driven Neural Netw"}, {"arrows": "to", "from": "Directional Graph Networks", "to": "Dual Accuracy-Quality-Driven Neural Netw"}, {"arrows": "to", "from": "k-hop Graph Neural Networks", "to": "Dual Accuracy-Quality-Driven Neural Netw"}, {"arrows": "to", "from": "Transformers are Graph Neural Networks", "to": "Dual Accuracy-Quality-Driven Neural Netw"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "A Recurrent Probabilistic Neural Network"}, {"arrows": "to", "from": "Parametrical Neural Network", "to": "A Recurrent Probabilistic Neural Network"}, {"arrows": "to", "from": "Graph Convolutional Neural Networks with", "to": "A Recurrent Probabilistic Neural Network"}, {"arrows": "to", "from": "Multiclass Graph-Based Large Margin Clas", "to": "A Recurrent Probabilistic Neural Network"}, {"arrows": "to", "from": "A Neural Network-Evolutionary Computatio", "to": "Missing Data Imputation with Adversarial"}, {"arrows": "to", "from": "Transition Propagation Graph Neural Netw", "to": "Missing Data Imputation with Adversarial"}, {"arrows": "to", "from": "Percolation Approach to Study Connectivi", "to": "Missing Data Imputation with Adversarial"}, {"arrows": "to", "from": "Adaptive Propagation Graph Convolutional", "to": "Missing Data Imputation with Adversarial"}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "Missing Data Imputation with Adversarial"}, {"arrows": "to", "from": "Acute Lymphoblastic Leukemia Detection U", "to": "Missing Data Imputation with Adversarial"}, {"arrows": "to", "from": "Study of a committee of neural networks ", "to": "Social Influence Prediction with Train a"}, {"arrows": "to", "from": "Transition Propagation Graph Neural Netw", "to": "Social Influence Prediction with Train a"}, {"arrows": "to", "from": "A Learning Framework for n-bit Quantized", "to": "Social Influence Prediction with Train a"}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "Social Influence Prediction with Train a"}, {"arrows": "to", "from": "Adaptive Propagation Graph Convolutional", "to": "Social Influence Prediction with Train a"}, {"arrows": "to", "from": "The Deep Arbitrary Polynomial Chaos Neur", "to": "mFI-PSO: A Flexible and Effective Method"}, {"arrows": "to", "from": "Study of a committee of neural networks ", "to": "mFI-PSO: A Flexible and Effective Method"}, {"arrows": "to", "from": "Tackling the Curse of Dimensionality wit", "to": "mFI-PSO: A Flexible and Effective Method"}, {"arrows": "to", "from": "Graph Convolutional Neural Networks with", "to": "mFI-PSO: A Flexible and Effective Method"}, {"arrows": "to", "from": "Towards Dropout Training for Convolution", "to": "NeuroCoreX: An Open-Source FPGA-Based Sp"}, {"arrows": "to", "from": "Further advantages of data augmentation ", "to": "NeuroCoreX: An Open-Source FPGA-Based Sp"}, {"arrows": "to", "from": "A Recurrent Probabilistic Neural Network", "to": "NeuroCoreX: An Open-Source FPGA-Based Sp"}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "On Information Plane Analyses of Neural "}, {"arrows": "to", "from": "Improving Generalization of Deep Neural ", "to": "On Information Plane Analyses of Neural "}, {"arrows": "to", "from": "Learning Active Subspaces and Discoverin", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "Deep Graph Neural Networks with Shallow ", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "Phase Transitions of Neural Networks", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "Study of a committee of neural networks ", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "A Recurrent Probabilistic Neural Network", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "Spiking Inception Module for Multi-layer", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Existence and Global Logarithmic Stabili"}, {"arrows": "to", "from": "Multiclass Graph-Based Large Margin Clas", "to": "Using Neural Networks for Relation Extra"}, {"arrows": "to", "from": "Directional Graph Networks", "to": "Understanding Neural Networks and Indivi"}, {"arrows": "to", "from": "Modern graph neural networks do worse th", "to": "Understanding Neural Networks and Indivi"}, {"arrows": "to", "from": "Hierarchical Attentional Hybrid Neural N", "to": "Adaptive Propagation Graph Convolutional"}, {"arrows": "to", "from": "Modern graph neural networks do worse th", "to": "Adaptive Propagation Graph Convolutional"}, {"arrows": "to", "from": "Improving Generalization of Deep Neural ", "to": "Adaptive Propagation Graph Convolutional"}, {"arrows": "to", "from": "Analyzing the Performance of Graph Neura", "to": "CiwGAN and fiwGAN: Encoding information "}, {"arrows": "to", "from": "mFI-PSO: A Flexible and Effective Method", "to": "CiwGAN and fiwGAN: Encoding information "}, {"arrows": "to", "from": "Modern graph neural networks do worse th", "to": "CiwGAN and fiwGAN: Encoding information "}, {"arrows": "to", "from": "Existence and Global Logarithmic Stabili", "to": "Synthesis of recurrent neural networks f"}, {"arrows": "to", "from": "mFI-PSO: A Flexible and Effective Method", "to": "Synthesis of recurrent neural networks f"}, {"arrows": "to", "from": "Continual Learning for Recurrent Neural ", "to": "Percolation Approach to Study Connectivi"}, {"arrows": "to", "from": "A Review on Neural Network Models of Sch", "to": "Graph Convolutional Neural Networks with"}, {"arrows": "to", "from": "Learning Active Subspaces and Discoverin", "to": "Graph Convolutional Neural Networks with"}, {"arrows": "to", "from": "Transition Propagation Graph Neural Netw", "to": "Graph Convolutional Neural Networks with"}, {"arrows": "to", "from": "Analyzing the Performance of Graph Neura", "to": "Graph Convolutional Neural Networks with"}, {"arrows": "to", "from": "On Information Plane Analyses of Neural ", "to": "Graph Convolutional Neural Networks with"}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "Graph Convolutional Neural Networks with"}, {"arrows": "to", "from": "MECCH: Metapath Context Convolution-base", "to": "Parametrical Neural Network"}, {"arrows": "to", "from": "Development of a sensory-neural network ", "to": "Parametrical Neural Network"}, {"arrows": "to", "from": "Further advantages of data augmentation ", "to": "k-hop Graph Neural Networks"}, {"arrows": "to", "from": "Graph Neural Networks for Graph Drawing", "to": "k-hop Graph Neural Networks"}, {"arrows": "to", "from": "Parametrical Neural Network", "to": "k-hop Graph Neural Networks"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,421 @@
+[
+  {
+    "community_id": 0,
+    "size": 9,
+    "members": [
+      "Chun Chen",
+      "Ji Zhao",
+      "Mingli Song",
+      "Tianli Zhang",
+      "Tongya Zheng",
+      "Xingen Wang",
+      "Xinyu Wang",
+      "Yunzhi Hao",
+      "Zunlei Feng"
+    ]
+  },
+  {
+    "community_id": 1,
+    "size": 2,
+    "members": [
+      "Alex Hernández-García",
+      "Peter König"
+    ]
+  },
+  {
+    "community_id": 2,
+    "size": 6,
+    "members": [
+      "Alok Choudhary",
+      "Ankit Agrawal",
+      "Arindam Paul",
+      "Dipendra Jha",
+      "Reda Al-Bahrani",
+      "Wei-keng Liao"
+    ]
+  },
+  {
+    "community_id": 3,
+    "size": 6,
+    "members": [
+      "Farid Mohammadi",
+      "Ilja Kröker",
+      "Sebastian Otte",
+      "Sergey Oladyshkin",
+      "Timothy Praditia",
+      "Wolfgang Nowak"
+    ]
+  },
+  {
+    "community_id": 4,
+    "size": 2,
+    "members": [
+      "Saurabh Verma",
+      "Zhi-Li Zhang"
+    ]
+  },
+  {
+    "community_id": 5,
+    "size": 6,
+    "members": [
+      "Dominique Beaini",
+      "Gabriele Corso",
+      "Pietro Liò",
+      "Saro Passaro",
+      "Vincent Létourneau",
+      "William L. Hamilton"
+    ]
+  },
+  {
+    "community_id": 6,
+    "size": 9,
+    "members": [
+      "Ajitesh Srivastava",
+      "Andrey Malevich",
+      "Hanqing Zeng",
+      "Long Jin",
+      "Muhan Zhang",
+      "Rajgopal Kannan",
+      "Ren Chen",
+      "Viktor Prasanna",
+      "Yinglong Xia"
+    ]
+  },
+  {
+    "community_id": 7,
+    "size": 3,
+    "members": [
+      "Christine Annette Shoemaker",
+      "Danny D'Agostino",
+      "Ilija Ilievski"
+    ]
+  },
+  {
+    "community_id": 8,
+    "size": 3,
+    "members": [
+      "Lu Wang",
+      "Shen-Huan Lyu",
+      "Zhi-Hua Zhou"
+    ]
+  },
+  {
+    "community_id": 9,
+    "size": 2,
+    "members": [
+      "Irwin King",
+      "Xinyu Fu"
+    ]
+  },
+  {
+    "community_id": 10,
+    "size": 2,
+    "members": [
+      "Alessio Micheli",
+      "Claudio Gallicchio"
+    ]
+  },
+  {
+    "community_id": 11,
+    "size": 3,
+    "members": [
+      "Antônio P. Braga",
+      "Luiz C. B. Torres",
+      "Vítor M. Hanriot"
+    ]
+  },
+  {
+    "community_id": 12,
+    "size": 2,
+    "members": [
+      "Federico Ricci-Tersenghi",
+      "Maria Chiara Angelini"
+    ]
+  },
+  {
+    "community_id": 13,
+    "size": 2,
+    "members": [
+      "Giorgio Morales",
+      "John W. Sheppard"
+    ]
+  },
+  {
+    "community_id": 14,
+    "size": 4,
+    "members": [
+      "Cleber Zanchettin",
+      "David Macêdo",
+      "Jader Abreu",
+      "Luis Fred"
+    ]
+  },
+  {
+    "community_id": 15,
+    "size": 4,
+    "members": [
+      "David Laredo",
+      "Jian-Qiao Sun",
+      "Oliver Schütze",
+      "Zhaoyin Chen"
+    ]
+  },
+  {
+    "community_id": 16,
+    "size": 5,
+    "members": [
+      "Hideaki Hayashi",
+      "Keisuke Shima",
+      "Taro Shibanoki",
+      "Toshio Tsuji",
+      "Yuichi Kurita"
+    ]
+  },
+  {
+    "community_id": 17,
+    "size": 3,
+    "members": [
+      "Aurelio Uncini",
+      "Indro Spinelli",
+      "Simone Scardapane"
+    ]
+  },
+  {
+    "community_id": 18,
+    "size": 4,
+    "members": [
+      "Hongbo Bo",
+      "Jun Hong",
+      "Ryan McConville",
+      "Weiru Liu"
+    ]
+  },
+  {
+    "community_id": 19,
+    "size": 5,
+    "members": [
+      "Hai Shu",
+      "Hongtu Zhu",
+      "Qiran Jia",
+      "Ronghua Shi",
+      "Ziqi Chen"
+    ]
+  },
+  {
+    "community_id": 20,
+    "size": 5,
+    "members": [
+      "Ashish Gautam",
+      "Prasanna Date",
+      "Robert Patton",
+      "Shruti Kulkarni",
+      "Thomas Potok"
+    ]
+  },
+  {
+    "community_id": 21,
+    "size": 3,
+    "members": [
+      "A. K. Ojha",
+      "C. Mallick",
+      "Dushmanta Mallick"
+    ]
+  },
+  {
+    "community_id": 22,
+    "size": 3,
+    "members": [
+      "Andre Lamurias",
+      "Diana Sousa",
+      "Francisco M. Couto"
+    ]
+  },
+  {
+    "community_id": 23,
+    "size": 3,
+    "members": [
+      "Bernhard C. Geiger",
+      "Kairen Liu",
+      "Rana Ali Amjad"
+    ]
+  },
+  {
+    "community_id": 24,
+    "size": 6,
+    "members": [
+      "Anja Philippsen",
+      "Daniel Oliva",
+      "Gordon Cheng",
+      "Pablo Lanillos",
+      "Yuichi Yamashita",
+      "Yukie Nagai"
+    ]
+  },
+  {
+    "community_id": 25,
+    "size": 4,
+    "members": [
+      "Andrea Cossu",
+      "Antonio Carta",
+      "Davide Bacciu",
+      "Vincenzo Lomonaco"
+    ]
+  },
+  {
+    "community_id": 26,
+    "size": 2,
+    "members": [
+      "Adam Trischler",
+      "Gabriele MT D'Eleuterio"
+    ]
+  },
+  {
+    "community_id": 27,
+    "size": 4,
+    "members": [
+      "Elisha Moses",
+      "Ilan Breskin",
+      "Jordi Soriano",
+      "Tsvi Tlusty"
+    ]
+  },
+  {
+    "community_id": 28,
+    "size": 5,
+    "members": [
+      "Adrian Munteanu",
+      "Duc Minh Nguyen",
+      "Giannis Bekoulis",
+      "Nikos Deligiannis",
+      "Tien Huu Do"
+    ]
+  },
+  {
+    "community_id": 29,
+    "size": 3,
+    "members": [
+      "A. L. Mikaelyan",
+      "B. V. Kryzhanovsky",
+      "L. B. Litinskii"
+    ]
+  },
+  {
+    "community_id": 30,
+    "size": 2,
+    "members": [
+      "Haibing Wu",
+      "Xiaodong Gu"
+    ]
+  },
+  {
+    "community_id": 31,
+    "size": 3,
+    "members": [
+      "George Dasoulas",
+      "Giannis Nikolentzos",
+      "Michalis Vazirgiannis"
+    ]
+  },
+  {
+    "community_id": 32,
+    "size": 4,
+    "members": [
+      "Changwon Seo",
+      "Kyeong-Joong Jeong",
+      "Sungsu Lim",
+      "Won-Yong Shin"
+    ]
+  },
+  {
+    "community_id": 33,
+    "size": 3,
+    "members": [
+      "Eva Švegl",
+      "Igor Grabec",
+      "Mihael Sok"
+    ]
+  },
+  {
+    "community_id": 34,
+    "size": 2,
+    "members": [
+      "Guilherme Vieira",
+      "Marcos Eduardo Valle"
+    ]
+  },
+  {
+    "community_id": 35,
+    "size": 4,
+    "members": [
+      "George Em Karniadakis",
+      "Kenji Kawaguchi",
+      "Khemraj Shukla",
+      "Zheyuan Hu"
+    ]
+  },
+  {
+    "community_id": 36,
+    "size": 2,
+    "members": [
+      "Claus C. Hilgetag",
+      "Marcus Kaiser"
+    ]
+  },
+  {
+    "community_id": 37,
+    "size": 2,
+    "members": [
+      "Matthew T. Dearing",
+      "Xiaoyan Wang"
+    ]
+  },
+  {
+    "community_id": 38,
+    "size": 4,
+    "members": [
+      "Jun Chen",
+      "Liang Liu",
+      "Xianfang Zeng",
+      "Yong Liu"
+    ]
+  },
+  {
+    "community_id": 39,
+    "size": 4,
+    "members": [
+      "Giancarlo Ruocco",
+      "Giorgio Gosti",
+      "Marco Leonetti",
+      "Viola Folli"
+    ]
+  },
+  {
+    "community_id": 40,
+    "size": 4,
+    "members": [
+      "Mingyuan Meng",
+      "Shanlin Xiao",
+      "Xingyu Yang",
+      "Zhiyi Yu"
+    ]
+  },
+  {
+    "community_id": 41,
+    "size": 3,
+    "members": [
+      "Gabriele Ciravegna",
+      "Marco Gori",
+      "Matteo Tiezzi"
+    ]
+  },
+  {
+    "community_id": 42,
+    "size": 4,
+    "members": [
+      "A. K. Malik",
+      "M. A. Ganaie",
+      "M. Sajid",
+      "M. Tanveer"
+    ]
+  }
+]

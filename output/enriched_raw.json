@@ -1,0 +1,1045 @@
+[
+  {
+    "arxiv_id": "2306.14753v1",
+    "title": "The Deep Arbitrary Polynomial Chaos Neural Network or how Deep Artificial Neural Networks could benefit from Data-Driven Homogeneous Chaos Theory",
+    "abstract": "Artificial Intelligence and Machine learning have been widely used in various fields of mathematical computing, physical modeling, computational science, communication science, and stochastic analysis. Approaches based on Deep Artificial Neural Networks (DANN) are very popular in our days. Depending on the learning task, the exact form of DANNs is determined via their multi-layer architecture, activation functions and the so-called loss function. However, for a majority of deep learning approaches based on DANNs, the kernel structure of neural signal processing remains the same, where the node response is encoded as a linear superposition of neural activity, while the non-linearity is triggered by the activation functions. In the current paper, we suggest to analyze the neural signal processing in DANNs from the point of view of homogeneous chaos theory as known from polynomial chaos expansion (PCE). From the PCE perspective, the (linear) response on each node of a DANN could be seen as a $1^{st}$ degree multi-variate polynomial of single neurons from the previous layer, i.e. linear weighted sum of monomials. From this point of view, the conventional DANN structure relies implicitly (but erroneously) on a Gaussian distribution of neural signals. Additionally, this view revels that by design DANNs do not necessarily fulfill any orthogonality or orthonormality condition for a majority of data-driven applications. Therefore, the prevailing handling of neural signals in DANNs could lead to redundant representation as any neural signal could contain some partial information from other neural signals. To tackle that challenge, we suggest to employ the data-driven generalization of PCE theory known as arbitrary polynomial chaos (aPC) to construct a corresponding multi-variate orthonormal representations on each node of a DANN to obtain Deep arbitrary polynomial chaos neural networks.",
+    "authors": [
+      "Sergey Oladyshkin",
+      "Timothy Praditia",
+      "Ilja Kröker",
+      "Farid Mohammadi",
+      "Wolfgang Nowak",
+      "Sebastian Otte"
+    ],
+    "published": "2023-06-26",
+    "categories": [
+      "cs.NE",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2306.14753v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2307.05639v2",
+    "title": "Learning Active Subspaces and Discovering Important Features with Gaussian Radial Basis Functions Neural Networks",
+    "abstract": "Providing a model that achieves a strong predictive performance and is simultaneously interpretable by humans is one of the most difficult challenges in machine learning research due to the conflicting nature of these two objectives. To address this challenge, we propose a modification of the radial basis function neural network model by equipping its Gaussian kernel with a learnable precision matrix. We show that precious information is contained in the spectrum of the precision matrix that can be extracted once the training of the model is completed. In particular, the eigenvectors explain the directions of maximum sensitivity of the model revealing the active subspace and suggesting potential applications for supervised dimensionality reduction. At the same time, the eigenvectors highlight the relationship in terms of absolute variation between the input and the latent variables, thereby allowing us to extract a ranking of the input variables based on their importance to the prediction task enhancing the model interpretability. We conducted numerical experiments for regression, classification, and feature selection tasks, comparing our model against popular machine learning models, the state-of-the-art deep learning-based embedding feature selection techniques, and a transformer model for tabular data. Our results demonstrate that the proposed model does not only yield an attractive prediction performance compared to the competitors but also provides meaningful and interpretable results that potentially could assist the decision-making process in real-world applications. A PyTorch implementation of the model is available on GitHub at the following link. https://github.com/dannyzx/Gaussian-RBFNN",
+    "authors": [
+      "Danny D'Agostino",
+      "Ilija Ilievski",
+      "Christine Annette Shoemaker"
+    ],
+    "published": "2023-07-11",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.NE",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2307.05639v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2211.12792v2",
+    "title": "MECCH: Metapath Context Convolution-based Heterogeneous Graph Neural Networks",
+    "abstract": "Heterogeneous graph neural networks (HGNNs) were proposed for representation learning on structural data with multiple types of nodes and edges. To deal with the performance degradation issue when HGNNs become deep, researchers combine metapaths into HGNNs to associate nodes closely related in semantics but far apart in the graph. However, existing metapath-based models suffer from either information loss or high computation costs. To address these problems, we present a novel Metapath Context Convolution-based Heterogeneous Graph Neural Network (MECCH). MECCH leverages metapath contexts, a new kind of graph structure that facilitates lossless node information aggregation while avoiding any redundancy. Specifically, MECCH applies three novel components after feature preprocessing to extract comprehensive information from the input graph efficiently: (1) metapath context construction, (2) metapath context encoder, and (3) convolutional metapath fusion. Experiments on five real-world heterogeneous graph datasets for node classification and link prediction show that MECCH achieves superior prediction accuracy compared with state-of-the-art baselines with improved computational efficiency.",
+    "authors": [
+      "Xinyu Fu",
+      "Irwin King"
+    ],
+    "published": "2022-11-23",
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2211.12792v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1901.06610v2",
+    "title": "Hierarchical Attentional Hybrid Neural Networks for Document Classification",
+    "abstract": "Document classification is a challenging task with important applications. The deep learning approaches to the problem have gained much attention recently. Despite the progress, the proposed models do not incorporate the knowledge of the document structure in the architecture efficiently and not take into account the contexting importance of words and sentences. In this paper, we propose a new approach based on a combination of convolutional neural networks, gated recurrent units, and attention mechanisms for document classification tasks. The main contribution of this work is the use of convolution layers to extract more meaningful, generalizable and abstract features by the hierarchical representation. The proposed method in this paper improves the results of the current attention-based approaches for document classification.",
+    "authors": [
+      "Jader Abreu",
+      "Luis Fred",
+      "David Macêdo",
+      "Cleber Zanchettin"
+    ],
+    "published": "2019-01-20",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "url": "http://arxiv.org/abs/1901.06610v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1905.05918v1",
+    "title": "A Neural Network-Evolutionary Computational Framework for Remaining Useful Life Estimation of Mechanical Systems",
+    "abstract": "This paper presents a framework for estimating the remaining useful life (RUL) of mechanical systems. The framework consists of a multi-layer perceptron and an evolutionary algorithm for optimizing the data-related parameters. The framework makes use of a strided time window to estimate the RUL for mechanical components. Tuning the data-related parameters can become a very time consuming task. The framework presented here automatically reshapes the data such that the efficiency of the model is increased. Furthermore, the complexity of the model is kept low, e.g. neural networks with few hidden layers and few neurons at each layer. Having simple models has several advantages like short training times and the capacity of being in environments with limited computational resources such as embedded systems. The proposed method is evaluated on the publicly available C-MAPSS dataset, its accuracy is compared against other state-of-the art methods for the same dataset.",
+    "authors": [
+      "David Laredo",
+      "Zhaoyin Chen",
+      "Oliver Schütze",
+      "Jian-Qiao Sun"
+    ],
+    "published": "2019-05-15",
+    "categories": [
+      "cs.LG",
+      "cs.NE",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1905.05918v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1906.10015v2",
+    "title": "A Review on Neural Network Models of Schizophrenia and Autism Spectrum Disorder",
+    "abstract": "This survey presents the most relevant neural network models of autism spectrum disorder and schizophrenia, from the first connectionist models to recent deep network architectures. We analyzed and compared the most representative symptoms with its neural model counterpart, detailing the alteration introduced in the network that generates each of the symptoms, and identifying their strengths and weaknesses. We additionally cross-compared Bayesian and free-energy approaches, as they are widely applied to modeling psychiatric disorders and share basic mechanisms with neural networks. Models of schizophrenia mainly focused on hallucinations and delusional thoughts using neural dysconnections or inhibitory imbalance as the predominating alteration. Models of autism rather focused on perceptual difficulties, mainly excessive attention to environment details, implemented as excessive inhibitory connections or increased sensory precision. We found an excessive tight view of the psychopathologies around one specific and simplified effect, usually constrained to the technical idiosyncrasy of the used network architecture. Recent theories and evidence on sensorimotor integration and body perception combined with modern neural network architectures could offer a broader and novel spectrum to approach these psychopathologies. This review emphasizes the power of artificial neural networks for modeling some symptoms of neurological disorders but also calls for further developing these techniques in the field of computational psychiatry.",
+    "authors": [
+      "Pablo Lanillos",
+      "Daniel Oliva",
+      "Anja Philippsen",
+      "Yuichi Yamashita",
+      "Yukie Nagai",
+      "Gordon Cheng"
+    ],
+    "published": "2019-06-24",
+    "categories": [
+      "q-bio.NC",
+      "cs.AI",
+      "cs.NE"
+    ],
+    "url": "http://arxiv.org/abs/1906.10015v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2103.07492v4",
+    "title": "Continual Learning for Recurrent Neural Networks: an Empirical Evaluation",
+    "abstract": "Learning continuously during all model lifetime is fundamental to deploy machine learning solutions robust to drifts in the data distribution. Advances in Continual Learning (CL) with recurrent neural networks could pave the way to a large number of applications where incoming data is non stationary, like natural language processing and robotics. However, the existing body of work on the topic is still fragmented, with approaches which are application-specific and whose assessment is based on heterogeneous learning protocols and datasets. In this paper, we organize the literature on CL for sequential data processing by providing a categorization of the contributions and a review of the benchmarks. We propose two new benchmarks for CL with sequential data based on existing datasets, whose characteristics resemble real-world applications. We also provide a broad empirical evaluation of CL and Recurrent Neural Networks in class-incremental scenario, by testing their ability to mitigate forgetting with a number of different strategies which are not specific to sequential data processing. Our results highlight the key role played by the sequence length and the importance of a clear specification of the CL scenario.",
+    "authors": [
+      "Andrea Cossu",
+      "Antonio Carta",
+      "Vincenzo Lomonaco",
+      "Davide Bacciu"
+    ],
+    "published": "2021-03-12",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "url": "http://arxiv.org/abs/2103.07492v4",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1512.00242v1",
+    "title": "Towards Dropout Training for Convolutional Neural Networks",
+    "abstract": "Recently, dropout has seen increasing use in deep learning. For deep convolutional neural networks, dropout is known to work well in fully-connected layers. However, its effect in convolutional and pooling layers is still not clear. This paper demonstrates that max-pooling dropout is equivalent to randomly picking activation based on a multinomial distribution at training time. In light of this insight, we advocate employing our proposed probabilistic weighted pooling, instead of commonly used max-pooling, to act as model averaging at test time. Empirical evidence validates the superiority of probabilistic weighted pooling. We also empirically show that the effect of convolutional dropout is not trivial, despite the dramatically reduced possibility of over-fitting due to the convolutional architecture. Elaborately designing dropout training simultaneously in max-pooling and fully-connected layers, we achieve state-of-the-art performance on MNIST, and very competitive results on CIFAR-10 and CIFAR-100, relative to other approaches without data augmentation. Finally, we compare max-pooling dropout and stochastic pooling, both of which introduce stochasticity based on multinomial distributions at pooling stage.",
+    "authors": [
+      "Haibing Wu",
+      "Xiaodong Gu"
+    ],
+    "published": "2015-12-01",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.NE"
+    ],
+    "url": "http://arxiv.org/abs/1512.00242v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1807.02477v1",
+    "title": "Development of a sensory-neural network for medical diagnosing",
+    "abstract": "Performance of a sensory-neural network developed for diagnosing of diseases is described. Information about patient's condition is provided by answers to the questionnaire. Questions correspond to sensors generating signals when patients acknowledge symptoms. These signals excite neurons in which characteristics of the diseases are represented by synaptic weights associated with indicators of symptoms. The disease corresponding to the most excited neuron is proposed as the result of diagnosing. Its reliability is estimated by the likelihood defined by the ratio of excitation of the most excited neuron and the complete neural network.",
+    "authors": [
+      "Igor Grabec",
+      "Eva Švegl",
+      "Mihael Sok"
+    ],
+    "published": "2018-07-06",
+    "categories": [
+      "cs.NE"
+    ],
+    "url": "http://arxiv.org/abs/1807.02477v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2205.13273v1",
+    "title": "Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks",
+    "abstract": "This paper features convolutional neural networks defined on hypercomplex algebras applied to classify lymphocytes in blood smear digital microscopic images. Such classification is helpful for the diagnosis of acute lymphoblast leukemia (ALL), a type of blood cancer. We perform the classification task using eight hypercomplex-valued convolutional neural networks (HvCNNs) along with real-valued convolutional networks. Our results show that HvCNNs perform better than the real-valued model, showcasing higher accuracy with a much smaller number of parameters. Moreover, we found that HvCNNs based on Clifford algebras processing HSV-encoded images attained the highest observed accuracies. Precisely, our HvCNN yielded an average accuracy rate of 96.6% using the ALL-IDB2 dataset with a 50% train-test split, a value extremely close to the state-of-the-art models but using a much simpler architecture with significantly fewer parameters.",
+    "authors": [
+      "Guilherme Vieira",
+      "Marcos Eduardo Valle"
+    ],
+    "published": "2022-05-26",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.NE",
+      "eess.IV"
+    ],
+    "url": "http://arxiv.org/abs/2205.13273v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1003.3081v1",
+    "title": "Optimal hierarchical modular topologies for producing limited sustained activation of neural networks",
+    "abstract": "An essential requirement for the representation of functional patterns in complex neural networks, such as the mammalian cerebral cortex, is the existence of stable regimes of network activation, typically arising from a limited parameter range. In this range of limited sustained activity (LSA), the activity of neural populations in the network persists between the extremes of either quickly dying out or activating the whole network. Hierarchical modular networks were previously found to show a wider parameter range for LSA than random or small-world networks not possessing hierarchical organization or multiple modules. Here we explored how variation in the number of hierarchical levels and modules per level influenced network dynamics and occurrence of LSA. We tested hierarchical configurations of different network sizes, approximating the large-scale networks linking cortical columns in one hemisphere of the rat, cat, or macaque monkey brain. Scaling of the network size affected the number of hierarchical levels and modules in the optimal networks, also depending on whether global edge density or the numbers of connections per node were kept constant. For constant edge density, only few network configurations, possessing an intermediate number of levels and a large number of modules, led to a large range of LSA independent of brain size. For a constant number of node connections, there was a trend for optimal configurations in larger-size networks to possess a larger number of hierarchical levels or more modules. These results may help to explain the trend to greater network complexity apparent in larger brains and may indicate that this complexity is required for maintaining stable levels of neural activation.",
+    "authors": [
+      "Marcus Kaiser",
+      "Claus C. Hilgetag"
+    ],
+    "published": "2010-03-16",
+    "categories": [
+      "q-bio.NC",
+      "cond-mat.dis-nn",
+      "physics.soc-ph"
+    ],
+    "url": "http://arxiv.org/abs/1003.3081v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2001.10696v5",
+    "title": "Spiking Inception Module for Multi-layer Unsupervised Spiking Neural Networks",
+    "abstract": "Spiking Neural Network (SNN), as a brain-inspired approach, is attracting attention due to its potential to produce ultra-high-energy-efficient hardware. Competitive learning based on Spike-Timing-Dependent Plasticity (STDP) is a popular method to train an unsupervised SNN. However, previous unsupervised SNNs trained through this method are limited to a shallow network with only one learnable layer and cannot achieve satisfactory results when compared with multi-layer SNNs. In this paper, we eased this limitation by: 1)We proposed a Spiking Inception (Sp-Inception) module, inspired by the Inception module in the Artificial Neural Network (ANN) literature. This module is trained through STDP-based competitive learning and outperforms the baseline modules on learning capability, learning efficiency, and robustness. 2)We proposed a Pooling-Reshape-Activate (PRA) layer to make the Sp-Inception module stackable. 3)We stacked multiple Sp-Inception modules to construct multi-layer SNNs. Our algorithm outperforms the baseline algorithms on the hand-written digit classification task, and reaches state-of-the-art results on the MNIST dataset among the existing unsupervised SNNs.",
+    "authors": [
+      "Mingyuan Meng",
+      "Xingyu Yang",
+      "Shanlin Xiao",
+      "Zhiyi Yu"
+    ],
+    "published": "2020-01-29",
+    "categories": [
+      "cs.NE",
+      "cs.LG",
+      "q-bio.NC"
+    ],
+    "url": "http://arxiv.org/abs/2001.10696v5",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1812.10761v3",
+    "title": "Improving Generalization of Deep Neural Networks by Leveraging Margin Distribution",
+    "abstract": "Recent research has used margin theory to analyze the generalization performance for deep neural networks (DNNs). The existed results are almost based on the spectrally-normalized minimum margin. However, optimizing the minimum margin ignores a mass of information about the entire margin distribution, which is crucial to generalization performance. In this paper, we prove a generalization upper bound dominated by the statistics of the entire margin distribution. Compared with the minimum margin bounds, our bound highlights an important measure for controlling the complexity, which is the ratio of the margin standard deviation to the expected margin. We utilize a convex margin distribution loss function on the deep neural networks to validate our theoretical results by optimizing the margin ratio. Experiments and visualizations confirm the effectiveness of our approach and the correlation between generalization gap and margin ratio.",
+    "authors": [
+      "Shen-Huan Lyu",
+      "Lu Wang",
+      "Zhi-Hua Zhou"
+    ],
+    "published": "2018-12-27",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1812.10761v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2506.22084v1",
+    "title": "Transformers are Graph Neural Networks",
+    "abstract": "We establish connections between the Transformer architecture, originally introduced for natural language processing, and Graph Neural Networks (GNNs) for representation learning on graphs. We show how Transformers can be viewed as message passing GNNs operating on fully connected graphs of tokens, where the self-attention mechanism capture the relative importance of all tokens w.r.t. each-other, and positional encodings provide hints about sequential ordering or structure. Thus, Transformers are expressive set processing networks that learn relationships among input elements without being constrained by apriori graphs. Despite this mathematical connection to GNNs, Transformers are implemented via dense matrix operations that are significantly more efficient on modern hardware than sparse message passing. This leads to the perspective that Transformers are GNNs currently winning the hardware lottery.",
+    "authors": [
+      "Chaitanya K. Joshi"
+    ],
+    "published": "2025-06-27",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "url": "http://arxiv.org/abs/2506.22084v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1911.08941v1",
+    "title": "Fast and Deep Graph Neural Networks",
+    "abstract": "We address the efficiency issue for the construction of a deep graph neural network (GNN). The approach exploits the idea of representing each input graph as a fixed point of a dynamical system (implemented through a recurrent neural network), and leverages a deep architectural organization of the recurrent units. Efficiency is gained by many aspects, including the use of small and very sparse networks, where the weights of the recurrent units are left untrained under the stability condition introduced in this work. This can be viewed as a way to study the intrinsic power of the architecture of a deep GNN, and also to provide insights for the set-up of more complex fully-trained models. Through experimental results, we show that even without training of the recurrent connections, the architecture of small deep GNN is surprisingly able to achieve or improve the state-of-the-art performance on a significant set of tasks in the field of graphs classification.",
+    "authors": [
+      "Claudio Gallicchio",
+      "Alessio Micheli"
+    ],
+    "published": "2019-11-20",
+    "categories": [
+      "cs.LG",
+      "math.DS",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1911.08941v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2512.13410v1",
+    "title": "Multiclass Graph-Based Large Margin Classifiers: Unified Approach for Support Vectors and Neural Networks",
+    "abstract": "While large margin classifiers are originally an outcome of an optimization framework, support vectors (SVs) can be obtained from geometric approaches. This article presents advances in the use of Gabriel graphs (GGs) in binary and multiclass classification problems. For Chipclass, a hyperparameter-less and optimization-less GG-based binary classifier, we discuss how activation functions and support edge (SE)-centered neurons affect the classification, proposing smoother functions and structural SV (SSV)-centered neurons to achieve margins with low probabilities and smoother classification contours. We extend the neural network architecture, which can be trained with backpropagation with a softmax function and a cross-entropy loss, or by solving a system of linear equations. A new subgraph-/distance-based membership function for graph regularization is also proposed, along with a new GG recomputation algorithm that is less computationally expensive than the standard approach. Experimental results with the Friedman test show that our method was better than previous GG-based classifiers and statistically equivalent to tree-based models.",
+    "authors": [
+      "Vítor M. Hanriot",
+      "Luiz C. B. Torres",
+      "Antônio P. Braga"
+    ],
+    "published": "2025-12-15",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2512.13410v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2206.13211v2",
+    "title": "Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set",
+    "abstract": "The recent work ``Combinatorial Optimization with Physics-Inspired Graph Neural Networks'' [Nat Mach Intell 4 (2022) 367] introduces a physics-inspired unsupervised Graph Neural Network (GNN) to solve combinatorial optimization problems on sparse graphs. To test the performances of these GNNs, the authors of the work show numerical results for two fundamental problems: maximum cut and maximum independent set (MIS). They conclude that \"the graph neural network optimizer performs on par or outperforms existing solvers, with the ability to scale beyond the state of the art to problems with millions of variables.\"   In this comment, we show that a simple greedy algorithm, running in almost linear time, can find solutions for the MIS problem of much better quality than the GNN. The greedy algorithm is faster by a factor of $10^4$ with respect to the GNN for problems with a million variables. We do not see any good reason for solving the MIS with these GNN, as well as for using a sledgehammer to crack nuts.   In general, many claims of superiority of neural networks in solving combinatorial problems are at risk of being not solid enough, since we lack standard benchmarks based on really hard problems. We propose one of such hard benchmarks, and we hope to see future neural network optimizers tested on these problems before any claim of superiority is made.",
+    "authors": [
+      "Maria Chiara Angelini",
+      "Federico Ricci-Tersenghi"
+    ],
+    "published": "2022-06-27",
+    "categories": [
+      "cs.LG",
+      "cond-mat.dis-nn",
+      "cs.AI",
+      "math.OC"
+    ],
+    "url": "http://arxiv.org/abs/2206.13211v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2212.06370v4",
+    "title": "Dual Accuracy-Quality-Driven Neural Network for Prediction Interval Generation",
+    "abstract": "Accurate uncertainty quantification is necessary to enhance the reliability of deep learning models in real-world applications. In the case of regression tasks, prediction intervals (PIs) should be provided along with the deterministic predictions of deep learning models. Such PIs are useful or \"high-quality\" as long as they are sufficiently narrow and capture most of the probability density. In this paper, we present a method to learn prediction intervals for regression-based neural networks automatically in addition to the conventional target predictions. In particular, we train two companion neural networks: one that uses one output, the target estimate, and another that uses two outputs, the upper and lower bounds of the corresponding PI. Our main contribution is the design of a novel loss function for the PI-generation network that takes into account the output of the target-estimation network and has two optimization objectives: minimizing the mean prediction interval width and ensuring the PI integrity using constraints that maximize the prediction interval probability coverage implicitly. Furthermore, we introduce a self-adaptive coefficient that balances both objectives within the loss function, which alleviates the task of fine-tuning. Experiments using a synthetic dataset, eight benchmark datasets, and a real-world crop yield prediction dataset showed that our method was able to maintain a nominal probability coverage and produce significantly narrower PIs without detriment to its target estimation accuracy when compared to those PIs generated by three state-of-the-art neural-network-based methods. In other words, our method was shown to produce higher-quality PIs.",
+    "authors": [
+      "Giorgio Morales",
+      "John W. Sheppard"
+    ],
+    "published": "2022-12-13",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2212.06370v4",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1911.06009v1",
+    "title": "A Recurrent Probabilistic Neural Network with Dimensionality Reduction Based on Time-series Discriminant Component Analysis",
+    "abstract": "This paper proposes a probabilistic neural network developed on the basis of time-series discriminant component analysis (TSDCA) that can be used to classify high-dimensional time-series patterns. TSDCA involves the compression of high-dimensional time series into a lower-dimensional space using a set of orthogonal transformations and the calculation of posterior probabilities based on a continuous-density hidden Markov model with a Gaussian mixture model expressed in the reduced-dimensional space. The analysis can be incorporated into a neural network, which is named a time-series discriminant component network (TSDCN), so that parameters of dimensionality reduction and classification can be obtained simultaneously as network coefficients according to a backpropagation through time-based learning algorithm with the Lagrange multiplier method. The TSDCN is considered to enable high-accuracy classification of high-dimensional time-series patterns and to reduce the computation time taken for network training. The validity of the TSDCN is demonstrated for high-dimensional artificial data and EEG signals in the experiments conducted during the study.",
+    "authors": [
+      "Hideaki Hayashi",
+      "Taro Shibanoki",
+      "Keisuke Shima",
+      "Yuichi Kurita",
+      "Toshio Tsuji"
+    ],
+    "published": "2019-11-14",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1911.06009v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1905.01907v2",
+    "title": "Missing Data Imputation with Adversarially-trained Graph Convolutional Networks",
+    "abstract": "Missing data imputation (MDI) is a fundamental problem in many scientific disciplines. Popular methods for MDI use global statistics computed from the entire data set (e.g., the feature-wise medians), or build predictive models operating independently on every instance. In this paper we propose a more general framework for MDI, leveraging recent work in the field of graph neural networks (GNNs). We formulate the MDI task in terms of a graph denoising autoencoder, where each edge of the graph encodes the similarity between two patterns. A GNN encoder learns to build intermediate representations for each example by interleaving classical projection layers and locally combining information between neighbors, while another decoding GNN learns to reconstruct the full imputed data set from this intermediate embedding. In order to speed-up training and improve the performance, we use a combination of multiple losses, including an adversarial loss implemented with the Wasserstein metric and a gradient penalty. We also explore a few extensions to the basic architecture involving the use of residual connections between layers, and of global statistics computed from the data set to improve the accuracy. On a large experimental evaluation, we show that our method robustly outperforms state-of-the-art approaches for MDI, especially for large percentages of missing values.",
+    "authors": [
+      "Indro Spinelli",
+      "Simone Scardapane",
+      "Aurelio Uncini"
+    ],
+    "published": "2019-05-06",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1905.01907v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2104.11641v1",
+    "title": "Social Influence Prediction with Train and Test Time Augmentation for Graph Neural Networks",
+    "abstract": "Data augmentation has been widely used in machine learning for natural language processing and computer vision tasks to improve model performance. However, little research has studied data augmentation on graph neural networks, particularly using augmentation at both train- and test-time. Inspired by the success of augmentation in other domains, we have designed a method for social influence prediction using graph neural networks with train- and test-time augmentation, which can effectively generate multiple augmented graphs for social networks by utilising a variational graph autoencoder in both scenarios. We have evaluated the performance of our method on predicting user influence on multiple social network datasets. Our experimental results show that our end-to-end approach, which jointly trains a graph autoencoder and social influence behaviour classification network, can outperform state-of-the-art approaches, demonstrating the effectiveness of train- and test-time augmentation on graph neural networks for social influence prediction. We observe that this is particularly effective on smaller graphs.",
+    "authors": [
+      "Hongbo Bo",
+      "Ryan McConville",
+      "Jun Hong",
+      "Weiru Liu"
+    ],
+    "published": "2021-04-23",
+    "categories": [
+      "cs.SI"
+    ],
+    "url": "http://arxiv.org/abs/2104.11641v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2006.03243v3",
+    "title": "mFI-PSO: A Flexible and Effective Method in Adversarial Image Generation for Deep Neural Networks",
+    "abstract": "Deep neural networks (DNNs) have achieved great success in image classification, but can be very vulnerable to adversarial attacks with small perturbations to images. To improve adversarial image generation for DNNs, we develop a novel method, called mFI-PSO, which utilizes a Manifold-based First-order Influence measure for vulnerable image and pixel selection and the Particle Swarm Optimization for various objective functions. Our mFI-PSO can thus effectively design adversarial images with flexible, customized options on the number of perturbed pixels, the misclassification probability, and the targeted incorrect class. Experiments demonstrate the flexibility and effectiveness of our mFI-PSO in adversarial attacks and its appealing advantages over some popular methods.",
+    "authors": [
+      "Hai Shu",
+      "Ronghua Shi",
+      "Qiran Jia",
+      "Hongtu Zhu",
+      "Ziqi Chen"
+    ],
+    "published": "2020-06-05",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2006.03243v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2506.14138v1",
+    "title": "NeuroCoreX: An Open-Source FPGA-Based Spiking Neural Network Emulator with On-Chip Learning",
+    "abstract": "Spiking Neural Networks (SNNs) are computational models inspired by the structure and dynamics of biological neuronal networks. Their event-driven nature enables them to achieve high energy efficiency, particularly when deployed on neuromorphic hardware platforms. Unlike conventional Artificial Neural Networks (ANNs), which primarily rely on layered architectures, SNNs naturally support a wide range of connectivity patterns, from traditional layered structures to small-world graphs characterized by locally dense and globally sparse connections. In this work, we introduce NeuroCoreX, an FPGA-based emulator designed for the flexible co-design and testing of SNNs. NeuroCoreX supports all-to-all connectivity, providing the capability to implement diverse network topologies without architectural restrictions. It features a biologically motivated local learning mechanism based on Spike-Timing-Dependent Plasticity (STDP). The neuron model implemented within NeuroCoreX is the Leaky Integrate-and-Fire (LIF) model, with current-based synapses facilitating spike integration and transmission . A Universal Asynchronous Receiver-Transmitter (UART) interface is provided for programming and configuring the network parameters, including neuron, synapse, and learning rule settings. Users interact with the emulator through a simple Python-based interface, streamlining SNN deployment from model design to hardware execution. NeuroCoreX is released as an open-source framework, aiming to accelerate research and development in energy-efficient, biologically inspired computing.",
+    "authors": [
+      "Ashish Gautam",
+      "Prasanna Date",
+      "Shruti Kulkarni",
+      "Robert Patton",
+      "Thomas Potok"
+    ],
+    "published": "2025-06-17",
+    "categories": [
+      "cs.NE",
+      "cs.AI"
+    ],
+    "url": "http://arxiv.org/abs/2506.14138v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2003.09671v3",
+    "title": "On Information Plane Analyses of Neural Network Classifiers -- A Review",
+    "abstract": "We review the current literature concerned with information plane analyses of neural network classifiers. While the underlying information bottleneck theory and the claim that information-theoretic compression is causally linked to generalization are plausible, empirical evidence was found to be both supporting and conflicting. We review this evidence together with a detailed analysis of how the respective information quantities were estimated. Our survey suggests that compression visualized in information planes is not necessarily information-theoretic, but is rather often compatible with geometric compression of the latent representations. This insight gives the information plane a renewed justification.   Aside from this, we shed light on the problem of estimating mutual information in deterministic neural networks and its consequences. Specifically, we argue that even in feed-forward neural networks the data processing inequality need not hold for estimates of mutual information. Similarly, while a fitting phase, in which the mutual information between the latent representation and the target increases, is necessary (but not sufficient) for good classification performance, depending on the specifics of mutual information estimation such a fitting phase need not be visible in the information plane.",
+    "authors": [
+      "Bernhard C. Geiger"
+    ],
+    "published": "2020-03-21",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.IT",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2003.09671v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1002.1164v1",
+    "title": "Existence and Global Logarithmic Stability of Impulsive Neural Networks with Time Delay",
+    "abstract": "The stability and convergence of the neural networks are the fundamental characteristics in the Hopfield type networks. Since time delay is ubiquitous in most physical and biological systems, more attention is being made for the delayed neural networks. The inclusion of time delay into a neural model is natural due to the finite transmission time of the interactions. The stability analysis of the neural networks depends on the Lyapunov function and hence it must be constructed for the given system. In this paper we have made an attempt to establish the logarithmic stability of the impulsive delayed neural networks by constructing suitable Lyapunov function.",
+    "authors": [
+      "A. K. Ojha",
+      "Dushmanta Mallick",
+      "C. Mallick"
+    ],
+    "published": "2010-02-05",
+    "categories": [
+      "cs.NE"
+    ],
+    "url": "http://arxiv.org/abs/1002.1164v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1905.11391v2",
+    "title": "Using Neural Networks for Relation Extraction from Biomedical Literature",
+    "abstract": "Using different sources of information to support automated extracting of relations between biomedical concepts contributes to the development of our understanding of biological systems. The primary comprehensive source of these relations is biomedical literature. Several relation extraction approaches have been proposed to identify relations between concepts in biomedical literature, namely, using neural networks algorithms. The use of multichannel architectures composed of multiple data representations, as in deep neural networks, is leading to state-of-the-art results. The right combination of data representations can eventually lead us to even higher evaluation scores in relation extraction tasks. Thus, biomedical ontologies play a fundamental role by providing semantic and ancestry information about an entity. The incorporation of biomedical ontologies has already been proved to enhance previous state-of-the-art results.",
+    "authors": [
+      "Diana Sousa",
+      "Andre Lamurias",
+      "Francisco M. Couto"
+    ],
+    "published": "2019-05-27",
+    "categories": [
+      "cs.CL",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1905.11391v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1804.06679v4",
+    "title": "Understanding Neural Networks and Individual Neuron Importance via Information-Ordered Cumulative Ablation",
+    "abstract": "In this work, we investigate the use of three information-theoretic quantities -- entropy, mutual information with the class variable, and a class selectivity measure based on Kullback-Leibler divergence -- to understand and study the behavior of already trained fully-connected feed-forward neural networks. We analyze the connection between these information-theoretic quantities and classification performance on the test set by cumulatively ablating neurons in networks trained on MNIST, FashionMNIST, and CIFAR-10. Our results parallel those recently published by Morcos et al., indicating that class selectivity is not a good indicator for classification performance. However, looking at individual layers separately, both mutual information and class selectivity are positively correlated with classification performance, at least for networks with ReLU activation functions. We provide explanations for this phenomenon and conclude that it is ill-advised to compare the proposed information-theoretic quantities across layers. Furthermore, we show that cumulative ablation of neurons with ascending or descending information-theoretic quantities can be used to formulate hypotheses regarding the joint behavior of multiple neurons, such as redundancy and synergy, with comparably low computational cost. We also draw connections to the information bottleneck theory for neural networks.",
+    "authors": [
+      "Rana Ali Amjad",
+      "Kairen Liu",
+      "Bernhard C. Geiger"
+    ],
+    "published": "2018-04-18",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.IT",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1804.06679v4",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2002.10306v3",
+    "title": "Adaptive Propagation Graph Convolutional Network",
+    "abstract": "Graph convolutional networks (GCNs) are a family of neural network models that perform inference on graph data by interleaving vertex-wise operations and message-passing exchanges across nodes. Concerning the latter, two key questions arise: (i) how to design a differentiable exchange protocol (e.g., a 1-hop Laplacian smoothing in the original GCN), and (ii) how to characterize the trade-off in complexity with respect to the local updates. In this paper, we show that state-of-the-art results can be achieved by adapting the number of communication steps independently at every node. In particular, we endow each node with a halting unit (inspired by Graves' adaptive computation time) that after every exchange decides whether to continue communicating or not. We show that the proposed adaptive propagation GCN (AP-GCN) achieves superior or similar results to the best proposed models so far on a number of benchmarks, while requiring a small overhead in terms of additional parameters. We also investigate a regularization term to enforce an explicit trade-off between communication and accuracy. The code for the AP-GCN experiments is released as an open-source library.",
+    "authors": [
+      "Indro Spinelli",
+      "Simone Scardapane",
+      "Aurelio Uncini"
+    ],
+    "published": "2020-02-24",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2002.10306v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2006.02951v3",
+    "title": "CiwGAN and fiwGAN: Encoding information in acoustic data to model lexical learning with Generative Adversarial Networks",
+    "abstract": "How can deep neural networks encode information that corresponds to words in human speech into raw acoustic data? This paper proposes two neural network architectures for modeling unsupervised lexical learning from raw acoustic inputs, ciwGAN (Categorical InfoWaveGAN) and fiwGAN (Featural InfoWaveGAN), that combine a Deep Convolutional GAN architecture for audio data (WaveGAN; arXiv:1705.07904) with an information theoretic extension of GAN -- InfoGAN (arXiv:1606.03657), and propose a new latent space structure that can model featural learning simultaneously with a higher level classification and allows for a very low-dimension vector representation of lexical items. Lexical learning is modeled as emergent from an architecture that forces a deep neural network to output data such that unique information is retrievable from its acoustic outputs. The networks trained on lexical items from TIMIT learn to encode unique information corresponding to lexical items in the form of categorical variables in their latent space. By manipulating these variables, the network outputs specific lexical items. The network occasionally outputs innovative lexical items that violate training data, but are linguistically interpretable and highly informative for cognitive modeling and neural network interpretability. Innovative outputs suggest that phonetic and phonological representations learned by the network can be productively recombined and directly paralleled to productivity in human speech: a fiwGAN network trained on `suit' and `dark' outputs innovative `start', even though it never saw `start' or even a [st] sequence in the training data. We also argue that setting latent featural codes to values well beyond training range results in almost categorical generation of prototypical lexical items and reveals underlying values of each latent code.",
+    "authors": [
+      "Gašper Beguš"
+    ],
+    "published": "2020-06-04",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2006.02951v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1512.05702v2",
+    "title": "Synthesis of recurrent neural networks for dynamical system simulation",
+    "abstract": "We review several of the most widely used techniques for training recurrent neural networks to approximate dynamical systems, then describe a novel algorithm for this task. The algorithm is based on an earlier theoretical result that guarantees the quality of the network approximation. We show that a feedforward neural network can be trained on the vector field representation of a given dynamical system using backpropagation, then recast, using matrix manipulations, as a recurrent network that replicates the original system's dynamics. After detailing this algorithm and its relation to earlier approaches, we present numerical examples that demonstrate its capabilities. One of the distinguishing features of our approach is that both the original dynamical systems and the recurrent networks that simulate them operate in continuous time.",
+    "authors": [
+      "Adam Trischler",
+      "Gabriele MT D'Eleuterio"
+    ],
+    "published": "2015-12-17",
+    "categories": [
+      "cs.NE"
+    ],
+    "url": "http://arxiv.org/abs/1512.05702v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1007.5016v1",
+    "title": "Percolation Approach to Study Connectivity in Living Neural Networks",
+    "abstract": "We study neural connectivity in cultures of rat hippocampal neurons. We measure the neurons' response to an electric stimulation for gradual lower connectivity, and characterize the size of the giant cluster in the network. The connectivity undergoes a percolation transition described by the critical exponent $β\\simeq 0.65$. We use a theoretic approach based on bond.percolation on a graph to describe the process of disintegration of the network and extract its statistical properties. Together with numerical simulations we show that the connectivity in the neural culture is local, characterized by a gaussian degree distribution and not a power law on",
+    "authors": [
+      "Jordi Soriano",
+      "Ilan Breskin",
+      "Elisha Moses",
+      "Tsvi Tlusty"
+    ],
+    "published": "2010-07-28",
+    "categories": [
+      "q-bio.NC",
+      "cond-mat.dis-nn",
+      "physics.bio-ph"
+    ],
+    "url": "http://arxiv.org/abs/1007.5016v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2008.12578v2",
+    "title": "Graph Convolutional Neural Networks with Node Transition Probability-based Message Passing and DropNode Regularization",
+    "abstract": "Graph convolutional neural networks (GCNNs) have received much attention recently, owing to their capability in handling graph-structured data. Among the existing GCNNs, many methods can be viewed as instances of a neural message passing motif; features of nodes are passed around their neighbors, aggregated and transformed to produce better nodes' representations. Nevertheless, these methods seldom use node transition probabilities, a measure that has been found useful in exploring graphs. Furthermore, when the transition probabilities are used, their transition direction is often improperly considered in the feature aggregation step, resulting in an inefficient weighting scheme. In addition, although a great number of GCNN models with increasing level of complexity have been introduced, the GCNNs often suffer from over-fitting when being trained on small graphs. Another issue of the GCNNs is over-smoothing, which tends to make nodes' representations indistinguishable. This work presents a new method to improve the message passing process based on node transition probabilities by properly considering the transition direction, leading to a better weighting scheme in nodes' features aggregation compared to the existing counterpart. Moreover, we propose a novel regularization method termed DropNode to address the over-fitting and over-smoothing issues simultaneously. DropNode randomly discards part of a graph, thus it creates multiple deformed versions of the graph, leading to data augmentation regularization effect. Additionally, DropNode lessens the connectivity of the graph, mitigating the effect of over-smoothing in deep GCNNs. Extensive experiments on eight benchmark datasets for node and graph classification tasks demonstrate the effectiveness of the proposed methods in comparison with the state of the art.",
+    "authors": [
+      "Tien Huu Do",
+      "Duc Minh Nguyen",
+      "Giannis Bekoulis",
+      "Adrian Munteanu",
+      "Nikos Deligiannis"
+    ],
+    "published": "2020-08-28",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2008.12578v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "0212541v1",
+    "title": "Parametrical Neural Network",
+    "abstract": "The storage capacity of the Hopfield model is about 15% of the network size. It can be increased significantly in the Potts-glass model of the associative memory only. In this model neurons can be in more than two different states. We show that even greater storage capacity can be achieved in the parametrical neural network (PNN) that is based on the parametrical four-wave mixing process that is well-known in nonlinear optics. We present a uniform formalism allowing us to describe both PNN and the Potts-glass associative memory. To estimate the storage capacity we use the Chebyshev-Chernov statistical technique.",
+    "authors": [
+      "B. V. Kryzhanovsky",
+      "L. B. Litinskii",
+      "A. L. Mikaelyan"
+    ],
+    "published": "2002-12-20",
+    "categories": [
+      "cond-mat.dis-nn",
+      "q-bio"
+    ],
+    "url": "http://arxiv.org/abs/cond-mat/0212541v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1907.06051v2",
+    "title": "k-hop Graph Neural Networks",
+    "abstract": "Graph neural networks (GNNs) have emerged recently as a powerful architecture for learning node and graph representations. Standard GNNs have the same expressive power as the Weisfeiler-Leman test of graph isomorphism in terms of distinguishing non-isomorphic graphs. However, it was recently shown that this test cannot identify fundamental graph properties such as connectivity and triangle freeness. We show that GNNs also suffer from the same limitation. To address this limitation, we propose a more expressive architecture, k-hop GNNs, which updates a node's representation by aggregating information not only from its direct neighbors, but from its k-hop neighborhood. We show that the proposed architecture can identify fundamental graph properties. We evaluate the proposed architecture on standard node classification and graph classification datasets. Our experimental evaluation confirms our theoretical findings since the proposed model achieves performance better or comparable to standard GNNs and to state-of-the-art algorithms.",
+    "authors": [
+      "Giannis Nikolentzos",
+      "George Dasoulas",
+      "Michalis Vazirgiannis"
+    ],
+    "published": "2019-07-13",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/1907.06051v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2108.08735v2",
+    "title": "SiReN: Sign-Aware Recommendation Using Graph Neural Networks",
+    "abstract": "In recent years, many recommender systems using network embedding (NE) such as graph neural networks (GNNs) have been extensively studied in the sense of improving recommendation accuracy. However, such attempts have focused mostly on utilizing only the information of positive user-item interactions with high ratings. Thus, there is a challenge on how to make use of low rating scores for representing users' preferences since low ratings can be still informative in designing NE-based recommender systems. In this study, we present SiReN, a new sign-aware recommender system based on GNN models. Specifically, SiReN has three key components: 1) constructing a signed bipartite graph for more precisely representing users' preferences, which is split into two edge-disjoint graphs with positive and negative edges each, 2) generating two embeddings for the partitioned graphs with positive and negative edges via a GNN model and a multi-layer perceptron (MLP), respectively, and then using an attention model to obtain the final embeddings, and 3) establishing a sign-aware Bayesian personalized ranking (BPR) loss function in the process of optimization. Through comprehensive experiments, we empirically demonstrate that SiReN consistently outperforms state-of-the-art NE-aided recommendation methods.",
+    "authors": [
+      "Changwon Seo",
+      "Kyeong-Joong Jeong",
+      "Sungsu Lim",
+      "Won-Yong Shin"
+    ],
+    "published": "2021-08-19",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.LG",
+      "cs.NE",
+      "cs.SI"
+    ],
+    "url": "http://arxiv.org/abs/2108.08735v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2504.19176v2",
+    "title": "Newton-Puiseux Analysis for Interpretability and Calibration of Complex-Valued Neural Networks",
+    "abstract": "Complex-valued neural networks (CVNNs) are particularly suitable for handling phase-sensitive signals, including electrocardiography (ECG), radar/sonar, and wireless in-phase/quadrature (I/Q) streams. Nevertheless, their \\emph{interpretability} and \\emph{probability calibration} remain insufficiently investigated. In this work, we present a Newton--Puiseux framework that examines the \\emph{local decision geometry} of a trained CVNN by (i) fitting a small, kink-aware polynomial surrogate to the \\emph{logit difference} in the vicinity of uncertain inputs, and (ii) factorizing this surrogate using Newton--Puiseux expansions to derive analytic branch descriptors, including exponents, multiplicities, and orientations. These descriptors provide phase-aligned directions that induce class flips in the original network and allow for a straightforward, \\emph{multiplicity-guided} temperature adjustment for improved calibration. We outline assumptions and diagnostic measures under which the surrogate proves informative and characterize potential failure modes arising from piecewise-holomorphic activations (e.g., modReLU). Our phase-aware analysis identifies sensitive directions and enhances Expected Calibration Error in two case studies beyond a controlled $\\C^2$ synthetic benchmark -- namely, the MIT--BIH arrhythmia (ECG) dataset and RadioML 2016.10a (wireless modulation) -- when compared to uncalibrated softmax and standard post-hoc baselines. We also present confidence intervals, non-parametric tests, and quantify sensitivity to inaccuracies in estimating branch multiplicity. Crucially, this method requires no modifications to the architecture and applies to any CVNN with complex logits transformed to real moduli.",
+    "authors": [
+      "Piotr Migus"
+    ],
+    "published": "2025-04-27",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2504.19176v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2307.12306v6",
+    "title": "Tackling the Curse of Dimensionality with Physics-Informed Neural Networks",
+    "abstract": "The curse-of-dimensionality taxes computational resources heavily with exponentially increasing computational cost as the dimension increases. This poses great challenges in solving high-dimensional PDEs, as Richard E. Bellman first pointed out over 60 years ago. While there has been some recent success in solving numerically partial differential equations (PDEs) in high dimensions, such computations are prohibitively expensive, and true scaling of general nonlinear PDEs to high dimensions has never been achieved. We develop a new method of scaling up physics-informed neural networks (PINNs) to solve arbitrary high-dimensional PDEs. The new method, called Stochastic Dimension Gradient Descent (SDGD), decomposes a gradient of PDEs into pieces corresponding to different dimensions and randomly samples a subset of these dimensional pieces in each iteration of training PINNs. We prove theoretically the convergence and other desired properties of the proposed method. We demonstrate in various diverse tests that the proposed method can solve many notoriously hard high-dimensional PDEs, including the Hamilton-Jacobi-Bellman (HJB) and the Schrödinger equations in tens of thousands of dimensions very fast on a single GPU using the PINNs mesh-free approach. Notably, we solve nonlinear PDEs with nontrivial, anisotropic, and inseparable solutions in 100,000 effective dimensions in 12 hours on a single GPU using SDGD with PINNs. Since SDGD is a general training methodology of PINNs, it can be applied to any current and future variants of PINNs to scale them up for arbitrary high-dimensional PDEs.",
+    "authors": [
+      "Zheyuan Hu",
+      "Khemraj Shukla",
+      "George Em Karniadakis",
+      "Kenji Kawaguchi"
+    ],
+    "published": "2023-07-23",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "math.DS",
+      "math.NA",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2307.12306v6",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2012.10840v2",
+    "title": "Analyzing the Performance of Graph Neural Networks with Pipe Parallelism",
+    "abstract": "Many interesting datasets ubiquitous in machine learning and deep learning can be described via graphs. As the scale and complexity of graph-structured datasets increase, such as in expansive social networks, protein folding, chemical interaction networks, and material phase transitions, improving the efficiency of the machine learning techniques applied to these is crucial. In this study, we focus on Graph Neural Networks (GNN) that have found great success in tasks such as node or edge classification and link prediction. However, standard GNN models have scaling limits due to necessary recursive calculations performed through dense graph relationships that lead to memory and runtime bottlenecks. While new approaches for processing larger networks are needed to advance graph techniques, and several have been proposed, we study how GNNs could be parallelized using existing tools and frameworks that are known to be successful in the deep learning community. In particular, we investigate applying pipeline parallelism to GNN models with GPipe, introduced by Google in 2018.",
+    "authors": [
+      "Matthew T. Dearing",
+      "Xiaoyan Wang"
+    ],
+    "published": "2020-12-20",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV",
+      "cs.DC"
+    ],
+    "url": "http://arxiv.org/abs/2012.10840v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2004.02396v1",
+    "title": "A Learning Framework for n-bit Quantized Neural Networks toward FPGAs",
+    "abstract": "The quantized neural network (QNN) is an efficient approach for network compression and can be widely used in the implementation of FPGAs. This paper proposes a novel learning framework for n-bit QNNs, whose weights are constrained to the power of two. To solve the gradient vanishing problem, we propose a reconstructed gradient function for QNNs in back-propagation algorithm that can directly get the real gradient rather than estimating an approximate gradient of the expected loss. We also propose a novel QNN structure named n-BQ-NN, which uses shift operation to replace the multiply operation and is more suitable for the inference on FPGAs. Furthermore, we also design a shift vector processing element (SVPE) array to replace all 16-bit multiplications with SHIFT operations in convolution operation on FPGAs. We also carry out comparable experiments to evaluate our framework. The experimental results show that the quantized models of ResNet, DenseNet and AlexNet through our learning framework can achieve almost the same accuracies with the original full-precision models. Moreover, when using our learning framework to train our n-BQ-NN from scratch, it can achieve state-of-the-art results compared with typical low-precision QNNs. Experiments on Xilinx ZCU102 platform show that our n-BQ-NN with our SVPE can execute 2.9 times faster than with the vector processing element (VPE) in inference. As the SHIFT operation in our SVPE array will not consume Digital Signal Processings (DSPs) resources on FPGAs, the experiments have shown that the use of SVPE array also reduces average energy consumption to 68.7% of the VPE array with 16-bit.",
+    "authors": [
+      "Jun Chen",
+      "Liang Liu",
+      "Yong Liu",
+      "Xianfang Zeng"
+    ],
+    "published": "2020-04-06",
+    "categories": [
+      "cs.LG",
+      "eess.SP",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/2004.02396v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1805.03886v1",
+    "title": "Effect of dilution in asymmetric recurrent neural networks",
+    "abstract": "We study with numerical simulation the possible limit behaviors of synchronous discrete-time deterministic recurrent neural networks composed of N binary neurons as a function of a network's level of dilution and asymmetry. The network dilution measures the fraction of neuron couples that are connected, and the network asymmetry measures to what extent the underlying connectivity matrix is asymmetric. For each given neural network, we study the dynamical evolution of all the different initial conditions, thus characterizing the full dynamical landscape without imposing any learning rule. Because of the deterministic dynamics, each trajectory converges to an attractor, that can be either a fixed point or a limit cycle. These attractors form the set of all the possible limit behaviors of the neural network. For each network, we then determine the convergence times, the limit cycles' length, the number of attractors, and the sizes of the attractors' basin. We show that there are two network structures that maximize the number of possible limit behaviors. The first optimal network structure is fully-connected and symmetric. On the contrary, the second optimal network structure is highly sparse and asymmetric. The latter optimal is similar to what observed in different biological neuronal circuits. These observations lead us to hypothesize that independently from any given learning model, an efficient and effective biologic network that stores a number of limit behaviors close to its maximum capacity tends to develop a connectivity structure similar to one of the optimal networks we found.",
+    "authors": [
+      "Viola Folli",
+      "Giorgio Gosti",
+      "Marco Leonetti",
+      "Giancarlo Ruocco"
+    ],
+    "published": "2018-05-10",
+    "categories": [
+      "cond-mat.dis-nn",
+      "cs.NE",
+      "q-bio.NC"
+    ],
+    "url": "http://arxiv.org/abs/1805.03886v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2109.10061v3",
+    "title": "Graph Neural Networks for Graph Drawing",
+    "abstract": "Graph Drawing techniques have been developed in the last few years with the purpose of producing aesthetically pleasing node-link layouts. Recently, the employment of differentiable loss functions has paved the road to the massive usage of Gradient Descent and related optimization algorithms. In this paper, we propose a novel framework for the development of Graph Neural Drawers (GND), machines that rely on neural computation for constructing efficient and complex maps. GNDs are Graph Neural Networks (GNNs) whose learning process can be driven by any provided loss function, such as the ones commonly employed in Graph Drawing. Moreover, we prove that this mechanism can be guided by loss functions computed by means of Feedforward Neural Networks, on the basis of supervision hints that express beauty properties, like the minimization of crossing edges. In this context, we show that GNNs can nicely be enriched by positional features to deal also with unlabelled vertexes. We provide a proof-of-concept by constructing a loss function for the edge-crossing and provide quantitative and qualitative comparisons among different GNN models working under the proposed framework.",
+    "authors": [
+      "Matteo Tiezzi",
+      "Gabriele Ciravegna",
+      "Marco Gori"
+    ],
+    "published": "2021-09-21",
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2109.10061v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2307.07881v2",
+    "title": "Graph Embedded Intuitionistic Fuzzy Random Vector Functional Link Neural Network for Class Imbalance Learning",
+    "abstract": "The domain of machine learning is confronted with a crucial research area known as class imbalance learning, which presents considerable hurdles in precise classification of minority classes. This issue can result in biased models where the majority class takes precedence in the training process, leading to the underrepresentation of the minority class. The random vector functional link (RVFL) network is a widely used and effective learning model for classification due to its good generalization performance and efficiency. However, it suffers when dealing with imbalanced datasets. To overcome this limitation, we propose a novel graph embedded intuitionistic fuzzy RVFL for class imbalance learning (GE-IFRVFL-CIL) model incorporating a weighting mechanism to handle imbalanced datasets. The proposed GE-IFRVFL-CIL model offers plethora of benefits: $(i)$ leveraging graph embedding to preserve the inherent topological structure of the datasets, $(ii)$ employing intuitionistic fuzzy theory to handle uncertainty and imprecision in the data, $(iii)$ and the most important, it tackles class imbalance learning. The amalgamation of a weighting scheme, graph embedding, and intuitionistic fuzzy sets leads to the superior performance of the proposed models on KEEL benchmark imbalanced datasets with and without Gaussian noise. Furthermore, we implemented the proposed GE-IFRVFL-CIL on the ADNI dataset and achieved promising results, demonstrating the model's effectiveness in real-world applications. The proposed GE-IFRVFL-CIL model offers a promising solution to address the class imbalance issue, mitigates the detrimental effect of noise and outliers, and preserves the inherent geometrical structures of the dataset.",
+    "authors": [
+      "M. A. Ganaie",
+      "M. Sajid",
+      "A. K. Malik",
+      "M. Tanveer"
+    ],
+    "published": "2023-07-15",
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2307.07881v2",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2304.07501v1",
+    "title": "Transition Propagation Graph Neural Networks for Temporal Networks",
+    "abstract": "Researchers of temporal networks (e.g., social networks and transaction networks) have been interested in mining dynamic patterns of nodes from their diverse interactions.   Inspired by recently powerful graph mining methods like skip-gram models and Graph Neural Networks (GNNs), existing approaches focus on generating temporal node embeddings sequentially with nodes' sequential interactions.   However, the sequential modeling of previous approaches cannot handle the transition structure between nodes' neighbors with limited memorization capacity.   Detailedly, an effective method for the transition structures is required to both model nodes' personalized patterns adaptively and capture node dynamics accordingly.   In this paper, we propose a method, namely Transition Propagation Graph Neural Networks (TIP-GNN), to tackle the challenges of encoding nodes' transition structures.   The proposed TIP-GNN focuses on the bilevel graph structure in temporal networks: besides the explicit interaction graph, a node's sequential interactions can also be constructed as a transition graph.   Based on the bilevel graph, TIP-GNN further encodes transition structures by multi-step transition propagation and distills information from neighborhoods by a bilevel graph convolution.   Experimental results over various temporal networks reveal the efficiency of our TIP-GNN, with at most 7.2\\% improvements of accuracy on temporal link prediction.   Extensive ablation studies further verify the effectiveness and limitations of the transition propagation module.   Our code is available at \\url{https://github.com/doujiang-zheng/TIP-GNN}.",
+    "authors": [
+      "Tongya Zheng",
+      "Zunlei Feng",
+      "Tianli Zhang",
+      "Yunzhi Hao",
+      "Mingli Song",
+      "Xingen Wang",
+      "Xinyu Wang",
+      "Ji Zhao",
+      "Chun Chen"
+    ],
+    "published": "2023-04-15",
+    "categories": [
+      "cs.IR"
+    ],
+    "url": "http://arxiv.org/abs/2304.07501v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2204.03935v1",
+    "title": "Study of a committee of neural networks for biometric hand-geometry recognition",
+    "abstract": "This Paper studies different committees of neural networks for biometric pattern recognition. We use the neural nets as classifiers for identification and verification purposes. We show that a committee of nets can improve the recognition rates when compared with a multi-start initialization algo-rithm that just picks up the neural net which offers the best performance. On the other hand, we found that there is no strong correlation between identifi-cation and verification applications using the same classifier.",
+    "authors": [
+      "Marcos Faundez-Zanuy"
+    ],
+    "published": "2022-04-08",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2204.03935v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1906.11052v1",
+    "title": "Further advantages of data augmentation on convolutional neural networks",
+    "abstract": "Data augmentation is a popular technique largely used to enhance the training of convolutional neural networks. Although many of its benefits are well known by deep learning researchers and practitioners, its implicit regularization effects, as compared to popular explicit regularization techniques, such as weight decay and dropout, remain largely unstudied. As a matter of fact, convolutional neural networks for image object classification are typically trained with both data augmentation and explicit regularization, assuming the benefits of all techniques are complementary. In this paper, we systematically analyze these techniques through ablation studies of different network architectures trained with different amounts of training data. Our results unveil a largely ignored advantage of data augmentation: networks trained with just data augmentation more easily adapt to different architectures and amount of training data, as opposed to weight decay and dropout, which require specific fine-tuning of their hyperparameters.",
+    "authors": [
+      "Alex Hernández-García",
+      "Peter König"
+    ],
+    "published": "2019-06-26",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/1906.11052v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1903.03178v4",
+    "title": "Transfer Learning Using Ensemble Neural Networks for Organic Solar Cell Screening",
+    "abstract": "Organic Solar Cells are a promising technology for solving the clean energy crisis in the world. However, generating candidate chemical compounds for solar cells is a time-consuming process requiring thousands of hours of laboratory analysis. For a solar cell, the most important property is the power conversion efficiency which is dependent on the highest occupied molecular orbitals (HOMO) values of the donor molecules. Recently, machine learning techniques have proved to be very useful in building predictive models for HOMO values of donor structures of Organic Photovoltaic Cells (OPVs). Since experimental datasets are limited in size, current machine learning models are trained on data derived from calculations based on density functional theory (DFT). Molecular line notations such as SMILES or InChI are popular input representations for describing the molecular structure of donor molecules. The two types of line representations encode different information, such as SMILES defines the bond types while InChi defines protonation. In this work, we present an ensemble deep neural network architecture, called SINet, which harnesses both the SMILES and InChI molecular representations to predict HOMO values and leverage the potential of transfer learning from a sizeable DFT-computed dataset- Harvard CEP to build more robust predictive models for relatively smaller HOPV datasets. Harvard CEP dataset contains molecular structures and properties for 2.3 million candidate donor structures for OPV while HOPV contains DFT-computed and experimental values of 350 and 243 molecules respectively. Our results demonstrate significant performance improvement from the use of transfer learning and leveraging both molecular representations.",
+    "authors": [
+      "Arindam Paul",
+      "Dipendra Jha",
+      "Reda Al-Bahrani",
+      "Wei-keng Liao",
+      "Alok Choudhary",
+      "Ankit Agrawal"
+    ],
+    "published": "2019-03-07",
+    "categories": [
+      "cs.LG",
+      "physics.chem-ph",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1903.03178v4",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "9704098v1",
+    "title": "Phase Transitions of Neural Networks",
+    "abstract": "The cooperative behaviour of interacting neurons and synapses is studied using models and methods from statistical physics. The competition between training error and entropy may lead to discontinuous properties of the neural network. This is demonstrated for a few examples: Perceptron, associative memory, learning from examples, generalization, multilayer networks, structure recognition, Bayesian estimate, on-line training, noise estimation and time series generation.",
+    "authors": [
+      "Wolfgang Kinzel"
+    ],
+    "published": "1997-04-11",
+    "categories": [
+      "cond-mat.dis-nn",
+      "q-bio"
+    ],
+    "url": "http://arxiv.org/abs/cond-mat/9704098v1",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "1909.10086v3",
+    "title": "Learning Universal Graph Neural Network Embeddings With Aid Of Transfer Learning",
+    "abstract": "Learning powerful data embeddings has become a center piece in machine learning, especially in natural language processing and computer vision domains. The crux of these embeddings is that they are pretrained on huge corpus of data in a unsupervised fashion, sometimes aided with transfer learning. However currently in the graph learning domain, embeddings learned through existing graph neural networks (GNNs) are task dependent and thus cannot be shared across different datasets. In this paper, we present a first powerful and theoretically guaranteed graph neural network that is designed to learn task-independent graph embeddings, thereafter referred to as deep universal graph embedding (DUGNN). Our DUGNN model incorporates a novel graph neural network (as a universal graph encoder) and leverages rich Graph Kernels (as a multi-task graph decoder) for both unsupervised learning and (task-specific) adaptive supervised learning. By learning task-independent graph embeddings across diverse datasets, DUGNN also reaps the benefits of transfer learning. Through extensive experiments and ablation studies, we show that the proposed DUGNN model consistently outperforms both the existing state-of-art GNN models and Graph Kernels by an increased accuracy of 3% - 8% on graph classification benchmark datasets.",
+    "authors": [
+      "Saurabh Verma",
+      "Zhi-Li Zhang"
+    ],
+    "published": "2019-09-22",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "url": "http://arxiv.org/abs/1909.10086v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2010.02863v4",
+    "title": "Directional Graph Networks",
+    "abstract": "The lack of anisotropic kernels in graph neural networks (GNNs) strongly limits their expressiveness, contributing to well-known issues such as over-smoothing. To overcome this limitation, we propose the first globally consistent anisotropic kernels for GNNs, allowing for graph convolutions that are defined according to topologicaly-derived directional flows. First, by defining a vector field in the graph, we develop a method of applying directional derivatives and smoothing by projecting node-specific messages into the field. Then, we propose the use of the Laplacian eigenvectors as such vector field. We show that the method generalizes CNNs on an $n$-dimensional grid and is provably more discriminative than standard GNNs regarding the Weisfeiler-Lehman 1-WL test. We evaluate our method on different standard benchmarks and see a relative error reduction of 8% on the CIFAR10 graph dataset and 11% to 32% on the molecular ZINC dataset, and a relative increase in precision of 1.6% on the MolPCBA dataset. An important outcome of this work is that it enables graph networks to embed directions in an unsupervised way, thus allowing a better representation of the anisotropic features in different physical or biological problems.",
+    "authors": [
+      "Dominique Beaini",
+      "Saro Passaro",
+      "Vincent Létourneau",
+      "William L. Hamilton",
+      "Gabriele Corso",
+      "Pietro Liò"
+    ],
+    "published": "2020-10-06",
+    "categories": [
+      "cs.LG",
+      "cs.CG",
+      "cs.SI"
+    ],
+    "url": "http://arxiv.org/abs/2010.02863v4",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  },
+  {
+    "arxiv_id": "2012.01380v3",
+    "title": "Deep Graph Neural Networks with Shallow Subgraph Samplers",
+    "abstract": "While Graph Neural Networks (GNNs) are powerful models for learning representations on graphs, most state-of-the-art models do not have significant accuracy gain beyond two to three layers. Deep GNNs fundamentally need to address: 1). expressivity challenge due to oversmoothing, and 2). computation challenge due to neighborhood explosion. We propose a simple \"deep GNN, shallow sampler\" design principle to improve both the GNN accuracy and efficiency -- to generate representation of a target node, we use a deep GNN to pass messages only within a shallow, localized subgraph. A properly sampled subgraph may exclude irrelevant or even noisy nodes, and still preserve the critical neighbor features and graph structures. The deep GNN then smooths the informative local signals to enhance feature learning, rather than oversmoothing the global graph signals into just \"white noise\". We theoretically justify why the combination of deep GNNs with shallow samplers yields the best learning performance. We then propose various sampling algorithms and neural architecture extensions to achieve good empirical results. On the largest public graph dataset, ogbn-papers100M, we achieve state-of-the-art accuracy with an order of magnitude reduction in hardware cost.",
+    "authors": [
+      "Hanqing Zeng",
+      "Muhan Zhang",
+      "Yinglong Xia",
+      "Ajitesh Srivastava",
+      "Andrey Malevich",
+      "Rajgopal Kannan",
+      "Viktor Prasanna",
+      "Long Jin",
+      "Ren Chen"
+    ],
+    "published": "2020-12-02",
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2012.01380v3",
+    "semantic_scholar_id": null,
+    "citation_count": 0,
+    "citations": [],
+    "references": []
+  }
+]

@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f0f1a;
+  --color-secondary: #1a1a2e;
+  --color-card: #16213e;
+  --color-accent-purple: #7c3aed;
+  --color-accent-teal: #06d6a0;
+  --color-danger: #ef4444;
+  --color-success: #10b981;
+}
+
+body {
+  @apply bg-primary text-white font-sans;
+}

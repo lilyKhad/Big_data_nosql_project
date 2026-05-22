@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaperGraph - Scientific Papers Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Paper Detail Modal -->
+    <div id="paper-modal-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('paper-modal-overlay')">&times;</button>
+            <h2 id="modal-title">Paper Title</h2>
+            <p id="modal-authors" class="text-secondary">Authors</p>
+            <div id="modal-categories" class="categories-container"></div>
+            
+            <div class="modal-meta">
+                <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> <span id="modal-citations">0</span> citations</span>
+                <span id="modal-date">Published: </span>
+            </div>
+
+            <div class="modal-abstract">
+                <p id="modal-abstract-text"></p>
+            </div>
+
+            <div class="modal-actions-area">
+                <div class="rating-widget">
+                    <span>Rate this paper:</span>
+                    <div id="modal-stars" class="stars-container">
+                        <!-- Stars injected via JS -->
+                    </div>
+                </div>
+                <a id="modal-link" href="#" target="_blank" class="btn-primary">View on arXiv</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Detail Modal -->
+    <div id="community-modal-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('community-modal-overlay')">&times;</button>
+            <h2 id="comm-modal-title">Community</h2>
+            <div class="modal-meta" style="margin-bottom: 20px;">
+                <span id="comm-modal-count">0 members</span>
+            </div>
+            <div id="comm-modal-members" class="member-tags-container">
+                <!-- Member tags injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+            PaperGraph
+        </div>
+        <nav class="nav-links">
+            <a href="#" class="nav-link active" data-section="dashboard">🏠 Dashboard</a>
+            <a href="#" class="nav-link" data-section="search">🔍 Search Papers</a>
+            <a href="#" class="nav-link" data-section="top-papers">📄 Top Papers</a>
+            <a href="#" class="nav-link" data-section="recommend">🤖 Recommendations</a>
+            <a href="#" class="nav-link" data-section="communities">👥 Communities</a>
+            <a href="#" class="nav-link" data-section="analytics">📊 Analytics</a>
+            <a href="#" class="nav-link" data-section="profile">👤 My Profile</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="topbar">
+            <h1 id="topbar-title">Dashboard</h1>
+            <div class="user-info">
+                <span id="topbar-user">Guest</span>
+            </div>
+        </header>
+
+        <!-- SECTION: DASHBOARD -->
+        <section id="section-dashboard" class="section active">
+            <div class="stat-cards-container">
+                <div class="stat-card">
+                    <div class="stat-icon">📄</div>
+                    <div class="stat-value" id="dash-total-papers">-</div>
+                    <div class="stat-label">Total Papers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-value" id="dash-total-comm">-</div>
+                    <div class="stat-label">Communities</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-value" id="dash-top-paper" style="font-size: 1.2rem; line-height: 1.2;">-</div>
+                    <div class="stat-label">Most Cited Paper</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">👤</div>
+                    <div class="stat-value" id="dash-active-user">Guest</div>
+                    <div class="stat-label">Active User</div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="dash-panel">
+                    <h2>Top 5 Papers</h2>
+                    <div id="dash-top-list" class="dash-list">
+                        <div class="loading-spinner"></div>
+                    </div>
+                </div>
+                <div class="dash-panel">
+                    <h2>Community Overview</h2>
+                    <div id="dash-comm-list" class="dash-list">
+                        <div class="loading-spinner"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: SEARCH PAPERS -->
+        <section id="section-search" class="section">
+            <div class="search-container">
+                <input type="text" id="search-input" class="search-bar" placeholder="Search papers by title or keyword..." onkeypress="if(event.key === 'Enter') handleSearch()">
+                <button class="btn-primary" onclick="handleSearch()">Search</button>
+            </div>
+            
+            <div id="search-loading" class="loading-container" style="display: none;">
+                <div class="loading-spinner"></div>
+                <p>Searching...</p>
+            </div>
+
+            <div id="search-results" class="paper-grid">
+                <!-- Results injected here -->
+            </div>
+        </section>
+
+        <!-- SECTION: TOP PAPERS -->
+        <section id="section-top-papers" class="section">
+            <div class="section-header">
+                <h2>Most Cited Papers</h2>
+                <button class="btn-secondary" onclick="loadTopPapers()">Refresh</button>
+            </div>
+
+            <div id="top-papers-loading" class="loading-container" style="display: none;">
+                <div class="loading-spinner"></div>
+            </div>
+
+            <div id="top-papers-list" class="ranked-list">
+                <!-- Ranked items injected here -->
+            </div>
+        </section>
+
+        <!-- SECTION: RECOMMENDATIONS -->
+        <section id="section-recommend" class="section">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="switchRecTab('by-paper')">By Paper</button>
+                <button class="tab-btn" onclick="switchRecTab('for-me')">For Me</button>
+            </div>
+
+            <!-- Tab 1: By Paper -->
+            <div id="rec-tab-by-paper" class="tab-content active">
+                <div class="rec-controls card-panel">
+                    <div class="input-group">
+                        <label>Enter arXiv ID</label>
+                        <input type="text" id="rec-arxiv-id" placeholder="e.g. 2301.00123">
+                    </div>
+                    <div class="input-group">
+                        <label>Method</label>
+                        <select id="rec-method">
+                            <option value="hybrid">Hybrid (Graph + TF-IDF)</option>
+                            <option value="graph">Graph Only</option>
+                            <option value="tfidf">TF-IDF Only</option>
+                        </select>
+                    </div>
+                    <div class="input-group" style="width: 100px;">
+                        <label>Count</label>
+                        <input type="number" id="rec-count" value="5" min="1" max="10">
+                    </div>
+                    <button class="btn-primary" style="align-self: flex-end;" onclick="handleGetRecommendations()">Get Recommendations</button>
+                </div>
+
+                <div id="rec-loading" class="loading-container" style="display: none;">
+                    <div class="loading-spinner"></div>
+                </div>
+                
+                <div id="rec-results" class="paper-grid" style="margin-top: 20px;">
+                    <!-- Results here -->
+                </div>
+            </div>
+
+            <!-- Tab 2: For Me -->
+            <div id="rec-tab-for-me" class="tab-content" style="display: none;">
+                <div id="rec-auth-required" class="card-panel" style="text-align: center; padding: 40px;">
+                    <h3>Please Login</h3>
+                    <p class="text-secondary" style="margin: 10px 0 20px;">You need to be logged in and have rated some papers to get personalized recommendations.</p>
+                    <button class="btn-primary" onclick="showSection('profile')">Go to Profile</button>
+                </div>
+
+                <div id="rec-auth-content" style="display: none;">
+                    <div class="section-header">
+                        <h2>Your Personalized Recommendations</h2>
+                        <button class="btn-primary" onclick="handleGetMyRecommendations()">Load Recommendations</button>
+                    </div>
+                    
+                    <div id="my-rec-loading" class="loading-container" style="display: none;">
+                        <div class="loading-spinner"></div>
+                    </div>
+                    
+                    <div id="my-rec-results" class="paper-grid" style="margin-top: 20px;">
+                        <!-- Results here -->
+                    </div>
+
+                    <h3 style="margin-top: 40px; margin-bottom: 20px;">Based on your recent views:</h3>
+                    <div id="my-rec-history" class="dash-list">
+                        <!-- History injected here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: COMMUNITIES -->
+        <section id="section-communities" class="section">
+            <div class="stat-cards-container" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-card">
+                    <div class="stat-value" id="comm-total">-</div>
+                    <div class="stat-label">Total Communities</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="comm-largest">-</div>
+                    <div class="stat-label">Largest Community Size</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="comm-avg">-</div>
+                    <div class="stat-label">Average Members</div>
+                </div>
+            </div>
+
+            <div id="comm-loading" class="loading-container" style="display: none;">
+                <div class="loading-spinner"></div>
+            </div>
+
+            <div id="communities-grid" class="paper-grid" style="margin-top: 30px;">
+                <!-- Communities injected here -->
+            </div>
+        </section>
+
+        <!-- SECTION: ANALYTICS -->
+        <section id="section-analytics" class="section">
+            <h2>Visual Analytics</h2>
+            
+            <div class="chart-panel">
+                <h3>Top 10 Papers by Citations</h3>
+                <div id="analytics-top-papers" class="css-chart-container">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+
+            <div class="chart-panel" style="margin-top: 30px;">
+                <h3>Community Size Distribution</h3>
+                <div id="analytics-communities" class="svg-chart-container" style="height: 300px; padding: 20px 0;">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+            
+            <div class="chart-panel" style="margin-top: 30px; border: 1px dashed var(--danger);">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3>API Connection Test</h3>
+                    <button class="btn-secondary" onclick="testAPI()">Run Tests</button>
+                </div>
+                <div id="api-test-results" class="dash-list" style="margin-top: 15px;">
+                    <p class="text-secondary">Click 'Run Tests' to verify backend connection.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: MY PROFILE -->
+        <section id="section-profile" class="section">
+            <!-- STATE B: Logged In -->
+            <div id="profile-auth-state">
+                <div class="card-panel profile-header">
+                    <div class="profile-avatar">👤</div>
+                    <div class="profile-info">
+                        <h2 id="prof-name">User Name</h2>
+                        <p id="prof-email" class="text-secondary">user@example.com</p>
+                        <div id="prof-interests" class="categories-container" style="margin-top: 10px;"></div>
+                    </div>
+                    <button class="btn-danger" style="margin-left: auto;" onclick="logoutUser()">Logout</button>
+                </div>
+
+                <div class="tabs" style="margin-top: 30px;">
+                    <button class="tab-btn active" onclick="switchProfileTab('history')">Viewing History</button>
+                    <button class="tab-btn" onclick="switchProfileTab('ratings')">My Ratings</button>
+                    <button class="tab-btn" onclick="switchProfileTab('bookmarks')">Bookmarks</button>
+                </div>
+
+                <div id="prof-tab-history" class="tab-content active">
+                    <div id="prof-history-list" class="dash-list"></div>
+                </div>
+
+                <div id="prof-tab-ratings" class="tab-content" style="display: none;">
+                    <div id="prof-ratings-list" class="dash-list"></div>
+                </div>
+
+                <div id="prof-tab-bookmarks" class="tab-content" style="display: none;">
+                    <div id="prof-bookmarks-list" class="dash-list"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
