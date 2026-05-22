@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 700px;
+                 background-color: #1a1a2e;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body><h2 style='text-align:center;font-family:Arial;color:#333;margin:20px'>Citation Network</h2>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#e63946", "font": {"color": "white"}, "id": "Optimal hierarchical modular topologies ", "label": "Optimal hierarchical modular topologies ", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Cerebral Cortex", "label": "Cerebral Cortex", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Does history repeat itself? Cortical col", "label": "Does history repeat itself? Cortical col", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Dynamical reconnection and stability con", "label": "Dynamical reconnection and stability con", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Cortical Hubs Form a Module for Multisen", "label": "Cortical Hubs Form a Module for Multisen", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Transformers are Graph Neural Networks", "label": "Transformers are Graph Neural Networks", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Flex Attention: A Programming Model for ", "label": "Flex Attention: A Programming Model for ", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "GPT-4 Technical Report", "label": "GPT-4 Technical Report", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "On Over-Squashing in Message Passing Neu", "label": "On Over-Squashing in Message Passing Neu", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Robust Speech Recognition via Large-Scal", "label": "Robust Speech Recognition via Large-Scal", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Recipe for a General, Powerful, Scalable", "label": "Recipe for a General, Powerful, Scalable", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "NeuroCoreX: An Open-Source FPGA-Based Sp", "label": "NeuroCoreX: An Open-Source FPGA-Based Sp", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "A Quarter of a Century of Neuromorphic A", "label": "A Quarter of a Century of Neuromorphic A", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Neuromorphic Computing for the Masses", "label": "Neuromorphic Computing for the Masses", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "A Suppression-based STDP Rule Resilient ", "label": "A Suppression-based STDP Rule Resilient ", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Neuro-Spark: A Submicrosecond Spiking Ne", "label": "Neuro-Spark: A Submicrosecond Spiking Ne", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Hyperparameter Optimization and Feature ", "label": "Hyperparameter Optimization and Feature ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Existence and Global Logarithmic Stabili", "label": "Existence and Global Logarithmic Stabili", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Aerodynamic Cooling of the Wall in the T", "label": "Aerodynamic Cooling of the Wall in the T", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Domain Decomposition Based High Performa", "label": "Domain Decomposition Based High Performa", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "A note on stability in model reduction", "label": "A note on stability in model reduction", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "A survey of linear matrix inequality tec", "label": "A survey of linear matrix inequality tec", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Delay-dependent robust \u210b \u221e control for u", "label": "Delay-dependent robust \u210b \u221e control for u", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "k-hop Graph Neural Networks", "label": "k-hop Graph Neural Networks", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "MixHop: Higher-Order Graph Convolutional", "label": "MixHop: Higher-Order Graph Convolutional", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Graph Kernels: A Survey", "label": "Graph Kernels: A Survey", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Fast Graph Representation Learning with ", "label": "Fast Graph Representation Learning with ", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Variational Recurrent Neural Networks fo", "label": "Variational Recurrent Neural Networks fo", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Graph Neural Networks With Convolutional", "label": "Graph Neural Networks With Convolutional", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Newton-Puiseux Analysis for Interpretabi", "label": "Newton-Puiseux Analysis for Interpretabi", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "CV-YOLO: A Complex-Valued Convolutional ", "label": "CV-YOLO: A Complex-Valued Convolutional ", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Confidence Calibration of Classifiers wi", "label": "Confidence Calibration of Classifiers wi", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Complex-Valued Neural-Network-Based Fede", "label": "Complex-Valued Neural-Network-Based Fede", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Tropical Geometric Tools for Machine Lea", "label": "Tropical Geometric Tools for Machine Lea", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Deep learning for full-field ultrasonic ", "label": "Deep learning for full-field ultrasonic ", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Tackling the Curse of Dimensionality wit", "label": "Tackling the Curse of Dimensionality wit", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Score-Based Physics-Informed Neural Netw", "label": "Score-Based Physics-Informed Neural Netw", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Hutchinson Trace Estimation for High-Dim", "label": "Hutchinson Trace Estimation for High-Dim", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Bias-Variance Trade-off in Physics-Infor", "label": "Bias-Variance Trade-off in Physics-Infor", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Learning stiff chemical kinetics using e", "label": "Learning stiff chemical kinetics using e", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Deep neural operators can serve as accur", "label": "Deep neural operators can serve as accur", "shape": "dot", "size": 15}, {"color": "#e63946", "font": {"color": "white"}, "id": "Effect of dilution in asymmetric recurre", "label": "Effect of dilution in asymmetric recurre", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Graph Theory", "label": "Graph Theory", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Interactive natural language acquisition", "label": "Interactive natural language acquisition", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "On the Maximum Storage Capacity of the H", "label": "On the Maximum Storage Capacity of the H", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Enhanced storage capacity with errors in", "label": "Enhanced storage capacity with errors in", "shape": "dot", "size": 15}, {"color": "#457b9d", "font": {"color": "white"}, "id": "Is cortical connectivity optimized for s", "label": "Is cortical connectivity optimized for s", "shape": "dot", "size": 15}]);
+                  edges = new vis.DataSet([{"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Cerebral Cortex"}, {"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Does history repeat itself? Cortical col"}, {"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Does history repeat itself? Cortical col"}, {"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Dynamical reconnection and stability con"}, {"arrows": "to", "from": "Optimal hierarchical modular topologies ", "to": "Cortical Hubs Form a Module for Multisen"}, {"arrows": "to", "from": "Transformers are Graph Neural Networks", "to": "Flex Attention: A Programming Model for "}, {"arrows": "to", "from": "Transformers are Graph Neural Networks", "to": "GPT-4 Technical Report"}, {"arrows": "to", "from": "Transformers are Graph Neural Networks", "to": "On Over-Squashing in Message Passing Neu"}, {"arrows": "to", "from": "Transformers are Graph Neural Networks", "to": "Robust Speech Recognition via Large-Scal"}, {"arrows": "to", "from": "Transformers are Graph Neural Networks", "to": "Recipe for a General, Powerful, Scalable"}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "A Quarter of a Century of Neuromorphic A"}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "Neuromorphic Computing for the Masses"}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "A Suppression-based STDP Rule Resilient "}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "Neuro-Spark: A Submicrosecond Spiking Ne"}, {"arrows": "to", "from": "NeuroCoreX: An Open-Source FPGA-Based Sp", "to": "Hyperparameter Optimization and Feature "}, {"arrows": "to", "from": "Existence and Global Logarithmic Stabili", "to": "Aerodynamic Cooling of the Wall in the T"}, {"arrows": "to", "from": "Existence and Global Logarithmic Stabili", "to": "Domain Decomposition Based High Performa"}, {"arrows": "to", "from": "Existence and Global Logarithmic Stabili", "to": "A note on stability in model reduction"}, {"arrows": "to", "from": "Existence and Global Logarithmic Stabili", "to": "A survey of linear matrix inequality tec"}, {"arrows": "to", "from": "Existence and Global Logarithmic Stabili", "to": "Delay-dependent robust \u210b \u221e control for u"}, {"arrows": "to", "from": "k-hop Graph Neural Networks", "to": "MixHop: Higher-Order Graph Convolutional"}, {"arrows": "to", "from": "k-hop Graph Neural Networks", "to": "Graph Kernels: A Survey"}, {"arrows": "to", "from": "k-hop Graph Neural Networks", "to": "Fast Graph Representation Learning with "}, {"arrows": "to", "from": "k-hop Graph Neural Networks", "to": "Variational Recurrent Neural Networks fo"}, {"arrows": "to", "from": "k-hop Graph Neural Networks", "to": "Graph Neural Networks With Convolutional"}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "CV-YOLO: A Complex-Valued Convolutional "}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "Confidence Calibration of Classifiers wi"}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "Complex-Valued Neural-Network-Based Fede"}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "Tropical Geometric Tools for Machine Lea"}, {"arrows": "to", "from": "Newton-Puiseux Analysis for Interpretabi", "to": "Deep learning for full-field ultrasonic "}, {"arrows": "to", "from": "Tackling the Curse of Dimensionality wit", "to": "Score-Based Physics-Informed Neural Netw"}, {"arrows": "to", "from": "Tackling the Curse of Dimensionality wit", "to": "Hutchinson Trace Estimation for High-Dim"}, {"arrows": "to", "from": "Tackling the Curse of Dimensionality wit", "to": "Bias-Variance Trade-off in Physics-Infor"}, {"arrows": "to", "from": "Tackling the Curse of Dimensionality wit", "to": "Learning stiff chemical kinetics using e"}, {"arrows": "to", "from": "Tackling the Curse of Dimensionality wit", "to": "Deep neural operators can serve as accur"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "Graph Theory"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "Interactive natural language acquisition"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "On the Maximum Storage Capacity of the H"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "Enhanced storage capacity with errors in"}, {"arrows": "to", "from": "Effect of dilution in asymmetric recurre", "to": "Is cortical connectivity optimized for s"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

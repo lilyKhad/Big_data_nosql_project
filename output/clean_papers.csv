@@ -1,0 +1,51 @@
+arxiv_id,title,authors,published,citation_count,num_references
+2306.14753v1,The Deep Arbitrary Polynomial Chaos Neural Network or how Deep Artificial Neural Networks could benefit from Data-Driven Homogeneous Chaos Theory,"Sergey Oladyshkin, Timothy Praditia, Ilja Kröker",2023-06-26,0,0
+2307.05639v2,Learning Active Subspaces and Discovering Important Features with Gaussian Radial Basis Functions Neural Networks,"Danny D'Agostino, Ilija Ilievski, Christine Annette Shoemaker",2023-07-11,0,0
+2211.12792v2,MECCH: Metapath Context Convolution-based Heterogeneous Graph Neural Networks,"Xinyu Fu, Irwin King",2022-11-23,0,0
+1901.06610v2,Hierarchical Attentional Hybrid Neural Networks for Document Classification,"Jader Abreu, Luis Fred, David Macêdo",2019-01-20,0,0
+1905.05918v1,A Neural Network-Evolutionary Computational Framework for Remaining Useful Life Estimation of Mechanical Systems,"David Laredo, Zhaoyin Chen, Oliver Schütze",2019-05-15,0,0
+1906.10015v2,A Review on Neural Network Models of Schizophrenia and Autism Spectrum Disorder,"Pablo Lanillos, Daniel Oliva, Anja Philippsen",2019-06-24,0,0
+2103.07492v4,Continual Learning for Recurrent Neural Networks: an Empirical Evaluation,"Andrea Cossu, Antonio Carta, Vincenzo Lomonaco",2021-03-12,0,0
+1512.00242v1,Towards Dropout Training for Convolutional Neural Networks,"Haibing Wu, Xiaodong Gu",2015-12-01,0,0
+1807.02477v1,Development of a sensory-neural network for medical diagnosing,"Igor Grabec, Eva Švegl, Mihael Sok",2018-07-06,0,0
+2205.13273v1,Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks,"Guilherme Vieira, Marcos Eduardo Valle",2022-05-26,0,0
+1003.3081v1,Optimal hierarchical modular topologies for producing limited sustained activation of neural networks,"Marcus Kaiser, Claus C. Hilgetag",2010-03-16,338,5
+2001.10696v5,Spiking Inception Module for Multi-layer Unsupervised Spiking Neural Networks,"Mingyuan Meng, Xingyu Yang, Shanlin Xiao",2020-01-29,0,0
+1812.10761v3,Improving Generalization of Deep Neural Networks by Leveraging Margin Distribution,"Shen-Huan Lyu, Lu Wang, Zhi-Hua Zhou",2018-12-27,0,0
+2506.22084v1,Transformers are Graph Neural Networks,Chaitanya K. Joshi,2025-06-27,67,5
+1911.08941v1,Fast and Deep Graph Neural Networks,"Claudio Gallicchio, Alessio Micheli",2019-11-20,0,0
+2512.13410v1,Multiclass Graph-Based Large Margin Classifiers: Unified Approach for Support Vectors and Neural Networks,"Vítor M. Hanriot, Luiz C. B. Torres, Antônio P. Braga",2025-12-15,0,0
+2206.13211v2,Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set,"Maria Chiara Angelini, Federico Ricci-Tersenghi",2022-06-27,0,0
+2212.06370v4,Dual Accuracy-Quality-Driven Neural Network for Prediction Interval Generation,"Giorgio Morales, John W. Sheppard",2022-12-13,0,0
+1911.06009v1,A Recurrent Probabilistic Neural Network with Dimensionality Reduction Based on Time-series Discriminant Component Analysis,"Hideaki Hayashi, Taro Shibanoki, Keisuke Shima",2019-11-14,0,0
+1905.01907v2,Missing Data Imputation with Adversarially-trained Graph Convolutional Networks,"Indro Spinelli, Simone Scardapane, Aurelio Uncini",2019-05-06,0,0
+2104.11641v1,Social Influence Prediction with Train and Test Time Augmentation for Graph Neural Networks,"Hongbo Bo, Ryan McConville, Jun Hong",2021-04-23,0,0
+2006.03243v3,mFI-PSO: A Flexible and Effective Method in Adversarial Image Generation for Deep Neural Networks,"Hai Shu, Ronghua Shi, Qiran Jia",2020-06-05,0,0
+2506.14138v1,NeuroCoreX: An Open-Source FPGA-Based Spiking Neural Network Emulator with On-Chip Learning,"Ashish Gautam, Prasanna Date, Shruti Kulkarni",2025-06-17,0,5
+2003.09671v3,On Information Plane Analyses of Neural Network Classifiers -- A Review,Bernhard C. Geiger,2020-03-21,0,0
+1002.1164v1,Existence and Global Logarithmic Stability of Impulsive Neural Networks with Time Delay,"A. K. Ojha, Dushmanta Mallick, C. Mallick",2010-02-05,1,5
+1905.11391v2,Using Neural Networks for Relation Extraction from Biomedical Literature,"Diana Sousa, Andre Lamurias, Francisco M. Couto",2019-05-27,0,0
+2002.10306v3,Adaptive Propagation Graph Convolutional Network,"Indro Spinelli, Simone Scardapane, Aurelio Uncini",2020-02-24,0,0
+1804.06679v4,Understanding Neural Networks and Individual Neuron Importance via Information-Ordered Cumulative Ablation,"Rana Ali Amjad, Kairen Liu, Bernhard C. Geiger",2018-04-18,0,0
+2006.02951v3,CiwGAN and fiwGAN: Encoding information in acoustic data to model lexical learning with Generative Adversarial Networks,Gašper Beguš,2020-06-04,0,0
+1512.05702v2,Synthesis of recurrent neural networks for dynamical system simulation,"Adam Trischler, Gabriele MT D'Eleuterio",2015-12-17,0,0
+1007.5016v1,Percolation Approach to Study Connectivity in Living Neural Networks,"Jordi Soriano, Ilan Breskin, Elisha Moses",2010-07-28,0,0
+2008.12578v2,Graph Convolutional Neural Networks with Node Transition Probability-based Message Passing and DropNode Regularization,"Tien Huu Do, Duc Minh Nguyen, Giannis Bekoulis",2020-08-28,0,0
+0212541v1,Parametrical Neural Network,"B. V. Kryzhanovsky, L. B. Litinskii, A. L. Mikaelyan",2002-12-20,0,0
+1907.06051v2,k-hop Graph Neural Networks,"Giannis Nikolentzos, George Dasoulas, Michalis Vazirgiannis",2019-07-13,124,5
+2108.08735v2,SiReN: Sign-Aware Recommendation Using Graph Neural Networks,"Changwon Seo, Kyeong-Joong Jeong, Sungsu Lim",2021-08-19,0,0
+2504.19176v2,Newton-Puiseux Analysis for Interpretability and Calibration of Complex-Valued Neural Networks,Piotr Migus,2025-04-27,0,5
+2307.12306v6,Tackling the Curse of Dimensionality with Physics-Informed Neural Networks,"Zheyuan Hu, Khemraj Shukla, George Em Karniadakis",2023-07-23,213,5
+2012.10840v2,Analyzing the Performance of Graph Neural Networks with Pipe Parallelism,"Matthew T. Dearing, Xiaoyan Wang",2020-12-20,0,0
+2004.02396v1,A Learning Framework for n-bit Quantized Neural Networks toward FPGAs,"Jun Chen, Liang Liu, Yong Liu",2020-04-06,0,0
+1805.03886v1,Effect of dilution in asymmetric recurrent neural networks,"Viola Folli, Giorgio Gosti, Marco Leonetti",2018-05-10,35,5
+2109.10061v3,Graph Neural Networks for Graph Drawing,"Matteo Tiezzi, Gabriele Ciravegna, Marco Gori",2021-09-21,0,0
+2307.07881v2,Graph Embedded Intuitionistic Fuzzy Random Vector Functional Link Neural Network for Class Imbalance Learning,"M. A. Ganaie, M. Sajid, A. K. Malik",2023-07-15,0,0
+2304.07501v1,Transition Propagation Graph Neural Networks for Temporal Networks,"Tongya Zheng, Zunlei Feng, Tianli Zhang",2023-04-15,0,0
+2204.03935v1,Study of a committee of neural networks for biometric hand-geometry recognition,Marcos Faundez-Zanuy,2022-04-08,0,0
+1906.11052v1,Further advantages of data augmentation on convolutional neural networks,"Alex Hernández-García, Peter König",2019-06-26,0,0
+1903.03178v4,Transfer Learning Using Ensemble Neural Networks for Organic Solar Cell Screening,"Arindam Paul, Dipendra Jha, Reda Al-Bahrani",2019-03-07,0,0
+9704098v1,Phase Transitions of Neural Networks,Wolfgang Kinzel,1997-04-11,0,0
+1909.10086v3,Learning Universal Graph Neural Network Embeddings With Aid Of Transfer Learning,"Saurabh Verma, Zhi-Li Zhang",2019-09-22,0,0
+2010.02863v4,Directional Graph Networks,"Dominique Beaini, Saro Passaro, Vincent Létourneau",2020-10-06,0,0
+2012.01380v3,Deep Graph Neural Networks with Shallow Subgraph Samplers,"Hanqing Zeng, Muhan Zhang, Yinglong Xia",2020-12-02,0,0
